@@ -119,3 +119,46 @@ document.querySelectorAll('.rd-btn, .rd-ask, #consultation-form button[type="sub
   b.append(label, icon);
   b.classList.add(small ? 'bx-sm' : 'bx');
 });
+
+// Scroll story: the statement lights up word by word, then "Design, Build,
+// Deliver" swap in place while the screen stays pinned.
+(function () {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var statement = document.querySelector('.rd-statement p'), journey = document.querySelector('.rd-journey');
+  if (!statement || !journey) return;
+  var text = statement.textContent.trim();
+  statement.setAttribute('aria-label', text);
+  statement.textContent = '';
+  var words = text.split(/\s+/).map(function (w) {
+    var span = document.createElement('span');
+    span.textContent = w;
+    span.setAttribute('aria-hidden', 'true');
+    statement.append(span, ' ');
+    return span;
+  });
+  var steps = journey.querySelectorAll('.rd-step'), bar = journey.querySelector('.rd-progress i');
+  journey.classList.add('is-live');
+  function clamp(v) { return Math.min(1, Math.max(0, v)); }
+  var queued = false;
+  function draw() {
+    queued = false;
+    var box = statement.getBoundingClientRect();
+    var read = clamp((innerHeight * 0.85 - box.top) / (box.height + innerHeight * 0.35));
+    words.forEach(function (w, i) { w.style.opacity = 0.16 + 0.84 * clamp(read * words.length - i); });
+    var j = journey.getBoundingClientRect();
+    var p = clamp(-j.top / (j.height - innerHeight));
+    bar.style.transform = 'scaleX(' + p + ')';
+    steps.forEach(function (s, i) {
+      var d = p * (steps.length - 1) - i;               // 0 when this step is centred
+      var o = clamp((0.62 - Math.abs(d)) / 0.34);
+      s.style.opacity = o;
+      s.style.filter = o < 1 ? 'blur(' + (1 - o) * 16 + 'px)' : '';
+      s.style.transform = 'translateY(' + -d * 90 + 'px) scale(' + (1 - Math.min(Math.abs(d), 1) * 0.08) + ')';
+      s.style.visibility = o ? 'visible' : 'hidden';
+    });
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(draw); } }
+  addEventListener('scroll', queue, { passive: true });
+  addEventListener('resize', queue);
+  draw();
+})();

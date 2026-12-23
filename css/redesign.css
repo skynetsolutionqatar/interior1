@@ -332,24 +332,48 @@ button:disabled { cursor: default; }
 }
 @media (prefers-reduced-motion: reduce) { .rd-btn::before, button[type="submit"]::before, .rd-ask::before { display: none; } }
 
-/* ===== Editorial buttons: square edge, thin frame, peach arrow box, fill slides across on hover ===== */
-.rd-btn, #consultation-form button[type="submit"], header .rd-ask { --h: 48px; --ink: #10233f; --fill: #10233f; --over: #fff; position: relative; display: inline-flex; align-items: center; justify-content: flex-start; height: var(--h); padding: 0 0 0 22px; gap: 22px; overflow: hidden; border: 1.5px solid var(--ink); border-radius: 4px; background: linear-gradient(var(--fill), var(--fill)) left / 0% 100% no-repeat transparent; box-shadow: none; color: var(--ink); transition: background-size .5s cubic-bezier(.22,1,.36,1), color .3s ease, scale .12s ease-out; }
-header .rd-ask { --h: 42px; --ink: #fff; --fill: #fff; --over: #10233f; padding-left: 18px; }
-header .rd-ask .material-symbols-outlined { display: none; }
-.rd-btn.rd-light { --ink: #fff; --fill: #fff; --over: #10233f; background: linear-gradient(var(--fill), var(--fill)) left / 0% 100% no-repeat transparent; color: var(--ink); }
-.rd-over .rd-btn { --h: 42px; padding-left: 18px; gap: 18px; }
-.rd-btn::before, #consultation-form button[type="submit"]::before, header .rd-ask::before { display: none; }
-.rd-btn::after, #consultation-form button[type="submit"]::after, header .rd-ask::after, .rd-btn.rd-light::after { content: "east"; align-self: stretch; height: auto; width: var(--h); flex-shrink: 0; display: grid; place-items: center; border-radius: 0; font: 400 20px/1 "Material Symbols Outlined"; letter-spacing: 0; text-transform: none; white-space: nowrap; background: #ffb996; color: #10233f; box-shadow: none; transition: letter-spacing .3s ease, padding .4s cubic-bezier(.22,1,.36,1); }
+/* ===== Advanced buttons (markup added by js/redesign.js) =====
+   dark capsule, light beam round the edge, rolling label, arrow that flies out and returns */
+@property --beam { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+html .bx.bx { --h: 52px; --bg: linear-gradient(180deg, #24447a, #0d1d38); --fg: #fff; position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: flex-start; gap: 18px; height: var(--h); padding: 0 6px 0 24px; overflow: hidden; border: 0; border-radius: 16px; background: var(--bg); color: var(--fg); box-shadow: 0 1px 2px rgb(11 26 48 / .2), 0 18px 32px -16px rgb(11 26 48 / .85), inset 0 1px 0 rgb(255 255 255 / .2); }
+html .bx.bx::after { display: none; }
+/* the beam: a conic gradient masked down to a 1.5px rim */
+html .bx.bx::before { content: ""; display: block; position: absolute; inset: 0; z-index: 0; pointer-events: none; border-radius: inherit; padding: 1.5px; translate: none; background: conic-gradient(from var(--beam), rgb(255 185 150 / .25) 0 62%, #ffb996 78%, #fff1e8 84%, #f08a62 90%, rgb(255 185 150 / .25)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: bx-beam 3.6s linear infinite; }
+@keyframes bx-beam { to { --beam: 360deg; } }
+html header .bx.bx { --h: 46px; --bg: rgb(11 26 48 / .72); padding-left: 20px; gap: 14px; border-radius: 14px; backdrop-filter: blur(14px) saturate(160%); }
+html .bx.bx.rd-light { --bg: linear-gradient(180deg, #fff, #eaf3fc); --fg: #10233f; }
+html .rd-over .bx.bx { --h: 46px; padding-left: 20px; gap: 14px; border-radius: 14px; }
 
-/* small links: words with a long arrow over a line that fills on hover */
-section .rd-link.rd-link { position: relative; height: auto; padding: 0 0 7px; gap: 12px; border-radius: 0; background: linear-gradient(#f08a62, #f08a62) left bottom / 28px 2px no-repeat, linear-gradient(rgb(16 35 63 / .16), rgb(16 35 63 / .16)) left bottom / 100% 2px no-repeat; color: #10233f; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; transition: background-size .45s cubic-bezier(.22,1,.36,1); }
-section .rd-link.rd-link::before { display: none; }
-section .rd-link.rd-link::after { content: "east"; width: auto; height: auto; flex-shrink: 0; border-radius: 0; background: none; color: #c25a36; font: 400 18px/1 "Material Symbols Outlined"; letter-spacing: 0; text-transform: none; transition: translate .4s cubic-bezier(.22,1,.36,1); }
+.bx-label { display: block; height: 1.4em; line-height: 1.4em; overflow: hidden; white-space: nowrap; }
+.bx-label > span { display: block; text-shadow: 0 1.4em currentColor; transition: translate .5s cubic-bezier(.22,1,.36,1); }
+.bx-icon { position: relative; width: calc(var(--h) - 12px); height: calc(var(--h) - 12px); flex-shrink: 0; overflow: hidden; border-radius: 11px; background: linear-gradient(160deg, #ffd2b8, #f7966f); color: #10233f; box-shadow: inset 0 1px 0 rgb(255 255 255 / .7); }
+.bx-icon > i, .bx-sm-icon > i { position: absolute; inset: 0; display: grid; place-items: center; font: 500 20px/1 "Material Symbols Outlined"; letter-spacing: 0; text-transform: none; transition: translate .5s cubic-bezier(.22,1,.36,1); }
+.bx-icon > i + i, .bx-sm-icon > i + i { translate: -130% 130%; }
+
+/* small links: glass chip with a round arrow */
+html .bx-sm.bx-sm { display: inline-flex; align-items: center; gap: 12px; height: 40px; padding: 0 5px 0 16px; border: 0; border-radius: 13px; background: linear-gradient(180deg, #fff, #edf5fc); color: #10233f; font-size: 13px; font-weight: 600; letter-spacing: 0; text-transform: none; box-shadow: 0 0 0 1px rgb(16 35 63 / .1), 0 10px 18px -12px rgb(30 70 125 / .6), inset 0 1px 0 #fff; transition: box-shadow .35s ease; }
+html .bx-sm.bx-sm::before, html .bx-sm.bx-sm::after { display: none; }
+.bx-sm-icon { position: relative; width: 30px; height: 30px; flex-shrink: 0; overflow: hidden; border-radius: 9px; background: linear-gradient(160deg, #2a4f85, #0b1a30); color: #ffc7a8; }
+.bx-sm-icon > i { font-size: 17px; }
+
+/* icons: glass tile with a two-tone rim; the symbol starts as a line and fills on hover */
+#services .grid > div.rounded-sm > .material-symbols-outlined,
+#services .items-start > .material-symbols-outlined,
+#contact .items-center > .material-symbols-outlined:not(.text-title-md) { border: 1.5px solid transparent; color: #10233f; font-variation-settings: "FILL" 0, "wght" 300; background: linear-gradient(150deg, #fff, #eaf3fc) padding-box, conic-gradient(from 200deg, #f08a62, #ffd2b8 25%, #b9d6f2 50%, #2a4f85 75%, #f08a62) border-box; box-shadow: 0 14px 24px -14px rgb(30 70 125 / .65), inset 0 0 0 4px rgb(255 255 255 / .7); transition: font-variation-settings .45s ease, color .3s ease, translate .45s cubic-bezier(.22,1,.36,1), box-shadow .45s ease, rotate .45s cubic-bezier(.22,1,.36,1); }
+#services .grid > div.rounded-sm > .material-symbols-outlined { width: 62px; height: 62px; border-radius: 20px; font-size: 30px; }
 
 @media (hover: hover) and (pointer: fine) {
-  .rd-btn:hover, #consultation-form button[type="submit"]:hover, header .rd-ask:hover { translate: none; background-size: 100% 100%; color: var(--over); }
-  .rd-btn:hover::after, #consultation-form button[type="submit"]:hover::after, header .rd-ask:hover::after { rotate: none; padding-left: 8px; }
-  section .rd-link.rd-link:hover { color: #10233f; background-size: 100% 2px, 100% 2px; }
-  section .rd-link.rd-link:hover::after { rotate: none; translate: 5px 0; }
+  html .bx.bx:hover { translate: 0 -2px; }
+  html .bx.bx:hover::before { translate: none; animation-duration: 1.4s; }
+  .bx:hover .bx-label > span, .bx-sm:hover .bx-label > span { translate: 0 -1.4em; }
+  .bx:hover .bx-icon > i:first-child, .bx-sm:hover .bx-sm-icon > i:first-child { translate: 130% -130%; }
+  .bx:hover .bx-icon > i + i, .bx-sm:hover .bx-sm-icon > i + i { translate: 0 0; }
+  html .bx-sm.bx-sm:hover { background: linear-gradient(180deg, #fff, #fff1ea); color: #10233f; box-shadow: 0 0 0 1.5px #f08a62, 0 14px 22px -12px rgb(214 110 72 / .65); }
+  #services .grid > div.rounded-sm:hover > .material-symbols-outlined,
+  #services .items-start:hover > .material-symbols-outlined,
+  #contact .items-center:hover > .material-symbols-outlined:not(.text-title-md) { rotate: none; translate: 0 -4px; color: #ffc7a8; font-variation-settings: "FILL" 1, "wght" 300; background: linear-gradient(160deg, #2a4f85, #0b1a30) padding-box, conic-gradient(from 20deg, #f08a62, #ffd2b8 25%, #b9d6f2 50%, #2a4f85 75%, #f08a62) border-box; box-shadow: 0 22px 30px -14px rgb(11 26 48 / .7), inset 0 0 0 4px rgb(255 255 255 / .08); }
 }
-@media (prefers-reduced-motion: reduce) { .rd-btn, header .rd-ask, button[type="submit"], .rd-link::after { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) {
+  html .bx.bx::before { animation: none; }
+  .bx-label > span, .bx-icon > i, .bx-sm-icon > i { transition: none; }
+}

@@ -100,3 +100,22 @@ document.querySelectorAll('[data-slider]').forEach(function (s) {
   document.addEventListener('pointerup', function () { state('down', false); });
   document.documentElement.addEventListener('pointerleave', function () { shown = false; state('on', false); });
 })();
+
+// Advanced buttons: rebuild each one as a rolling label plus an arrow tile.
+// The element itself is kept, so its link and click handlers still work.
+document.querySelectorAll('.rd-btn, .rd-ask, #consultation-form button[type="submit"], .rd-link').forEach(function (b) {
+  var copy = b.cloneNode(true);
+  copy.querySelectorAll('.material-symbols-outlined').forEach(function (n) { n.remove(); });
+  var text = copy.textContent.trim();
+  var small = b.classList.contains('rd-link');
+  var label = document.createElement('span'), inner = document.createElement('span'), icon = document.createElement('span');
+  label.className = 'bx-label';
+  inner.textContent = text;
+  label.appendChild(inner);
+  icon.className = small ? 'bx-sm-icon' : 'bx-icon';
+  icon.setAttribute('aria-hidden', 'true');
+  icon.innerHTML = '<i>arrow_outward</i><i>arrow_outward</i>';
+  b.textContent = '';
+  b.append(label, icon);
+  b.classList.add(small ? 'bx-sm' : 'bx');
+});

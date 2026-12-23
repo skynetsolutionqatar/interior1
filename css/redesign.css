@@ -294,3 +294,62 @@ button:disabled { cursor: default; }
 /* pulse: a soft halo spreads out from the dot and fades */
 .rd-cursor-dot i::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: rgb(240 138 98 / .55); z-index: -1; animation: rd-pulse 1.8s cubic-bezier(.22,1,.36,1) infinite; }
 @keyframes rd-pulse { from { transform: scale(1); opacity: 1; } to { transform: scale(4.5); opacity: 0; } }
+
+/* ===== Buttons and icons, second pass ===== */
+/* crisp icon-font arrows in place of the text character */
+.rd-btn::after, .rd-link::after, .rd-links a::after { content: "arrow_outward"; font-family: "Material Symbols Outlined"; font-weight: 500; line-height: 1; letter-spacing: 0; text-transform: none; white-space: nowrap; }
+.rd-btn::after { width: 36px; height: 36px; font-size: 19px; }
+.rd-link::after { width: 28px; height: 28px; font-size: 16px; }
+.rd-links a::after { width: 34px; height: 34px; font-size: 18px; }
+
+/* main buttons: layered peach with a bright top edge and a light sweep on hover */
+.rd-btn, button[type="submit"], .rd-ask { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(180deg, #ffd2b8 0%, #ffb390 48%, #f7966f 100%); box-shadow: 0 1px 2px rgb(16 35 63 / .12), 0 16px 30px -14px rgb(214 110 72 / .85), inset 0 1px 0 rgb(255 255 255 / .75), inset 0 -2px 6px rgb(190 80 45 / .25); }
+.rd-btn.rd-light { background: #fff; }
+.rd-btn::before, button[type="submit"]::before, .rd-ask::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / .75) 50%, transparent 70%); translate: -120% 0; }
+.rd-ask { padding: 5px 20px 5px 5px; gap: 10px; font-weight: 600; }
+.rd-ask .material-symbols-outlined { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #10233f; color: #ffc7a8; font-size: 18px; font-variation-settings: "FILL" 1; }
+
+/* WhatsApp: white with its icon in a navy chip */
+#contact a[href^="https://wa.me"] { padding: 6px 24px 6px 6px; gap: 12px; }
+#contact a[href^="https://wa.me"] > .material-symbols-outlined { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: #10233f; color: #ffc7a8; font-variation-settings: "FILL" 1; }
+
+/* round controls: frosted white with a fine ring */
+.rd-pager button, #testimonial-prev, #testimonial-next, .rd-play, .rd-round { background: linear-gradient(180deg, #fff, #eef5fc); box-shadow: 0 0 0 1px rgb(16 35 63 / .08), 0 10px 20px -10px rgb(30 70 125 / .45), inset 0 1px 0 #fff; }
+
+/* service icons: navy squircle, filled symbol, peach plate tucked behind */
+#services .grid > div.rounded-sm > .material-symbols-outlined { position: relative; isolation: isolate; width: 58px; height: 58px; border-radius: 20px; font-size: 28px; font-variation-settings: "FILL" 1, "wght" 300; background: linear-gradient(160deg, #2a4f85 0%, #163055 45%, #0b1a30 100%); box-shadow: 9px 9px 0 -1px #ffe1d2, 0 16px 26px -14px rgb(11 26 48 / .8), inset 0 1px 0 rgb(255 255 255 / .28); transition: box-shadow .4s cubic-bezier(.22,1,.36,1), translate .4s cubic-bezier(.22,1,.36,1); }
+
+/* smaller icons: soft peach glass tiles */
+#services .items-start > .material-symbols-outlined,
+#contact .items-center > .material-symbols-outlined:not(.text-title-md) { width: 46px; height: 46px; border-radius: 16px; color: #10233f; font-variation-settings: "FILL" 1, "wght" 300; background: linear-gradient(150deg, #fff 0%, #ffe6da 55%, #ffd0b8 100%); box-shadow: 0 0 0 1px rgb(240 138 98 / .22), 0 12px 20px -12px rgb(214 110 72 / .7), inset 0 1px 0 #fff; }
+.project-card button > .material-symbols-outlined { width: 36px; height: 36px; background: linear-gradient(180deg, #ffd2b8, #f7966f); box-shadow: 0 10px 18px -10px rgb(214 110 72 / .9), inset 0 1px 0 rgb(255 255 255 / .7); }
+
+@media (hover: hover) and (pointer: fine) {
+  .rd-btn:not(.rd-light):hover::before, button[type="submit"]:hover::before, .rd-ask:hover::before { translate: 120% 0; transition: translate .8s cubic-bezier(.22,1,.36,1); }
+  .rd-btn:hover::after { rotate: 45deg; }
+  #services .grid > div.rounded-sm:hover > .material-symbols-outlined { rotate: 0deg; translate: 0 -3px; box-shadow: 13px 13px 0 -1px #ffd0b8, 0 20px 30px -14px rgb(11 26 48 / .8), inset 0 1px 0 rgb(255 255 255 / .28); }
+  .rd-pager button:not(:disabled):hover, #testimonial-prev:hover, #testimonial-next:hover { background: #10233f; }
+}
+@media (prefers-reduced-motion: reduce) { .rd-btn::before, button[type="submit"]::before, .rd-ask::before { display: none; } }
+
+/* ===== Editorial buttons: square edge, thin frame, peach arrow box, fill slides across on hover ===== */
+.rd-btn, #consultation-form button[type="submit"], header .rd-ask { --h: 48px; --ink: #10233f; --fill: #10233f; --over: #fff; position: relative; display: inline-flex; align-items: center; justify-content: flex-start; height: var(--h); padding: 0 0 0 22px; gap: 22px; overflow: hidden; border: 1.5px solid var(--ink); border-radius: 4px; background: linear-gradient(var(--fill), var(--fill)) left / 0% 100% no-repeat transparent; box-shadow: none; color: var(--ink); transition: background-size .5s cubic-bezier(.22,1,.36,1), color .3s ease, scale .12s ease-out; }
+header .rd-ask { --h: 42px; --ink: #fff; --fill: #fff; --over: #10233f; padding-left: 18px; }
+header .rd-ask .material-symbols-outlined { display: none; }
+.rd-btn.rd-light { --ink: #fff; --fill: #fff; --over: #10233f; background: linear-gradient(var(--fill), var(--fill)) left / 0% 100% no-repeat transparent; color: var(--ink); }
+.rd-over .rd-btn { --h: 42px; padding-left: 18px; gap: 18px; }
+.rd-btn::before, #consultation-form button[type="submit"]::before, header .rd-ask::before { display: none; }
+.rd-btn::after, #consultation-form button[type="submit"]::after, header .rd-ask::after, .rd-btn.rd-light::after { content: "east"; align-self: stretch; height: auto; width: var(--h); flex-shrink: 0; display: grid; place-items: center; border-radius: 0; font: 400 20px/1 "Material Symbols Outlined"; letter-spacing: 0; text-transform: none; white-space: nowrap; background: #ffb996; color: #10233f; box-shadow: none; transition: letter-spacing .3s ease, padding .4s cubic-bezier(.22,1,.36,1); }
+
+/* small links: words with a long arrow over a line that fills on hover */
+section .rd-link.rd-link { position: relative; height: auto; padding: 0 0 7px; gap: 12px; border-radius: 0; background: linear-gradient(#f08a62, #f08a62) left bottom / 28px 2px no-repeat, linear-gradient(rgb(16 35 63 / .16), rgb(16 35 63 / .16)) left bottom / 100% 2px no-repeat; color: #10233f; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; transition: background-size .45s cubic-bezier(.22,1,.36,1); }
+section .rd-link.rd-link::before { display: none; }
+section .rd-link.rd-link::after { content: "east"; width: auto; height: auto; flex-shrink: 0; border-radius: 0; background: none; color: #c25a36; font: 400 18px/1 "Material Symbols Outlined"; letter-spacing: 0; text-transform: none; transition: translate .4s cubic-bezier(.22,1,.36,1); }
+
+@media (hover: hover) and (pointer: fine) {
+  .rd-btn:hover, #consultation-form button[type="submit"]:hover, header .rd-ask:hover { translate: none; background-size: 100% 100%; color: var(--over); }
+  .rd-btn:hover::after, #consultation-form button[type="submit"]:hover::after, header .rd-ask:hover::after { rotate: none; padding-left: 8px; }
+  section .rd-link.rd-link:hover { color: #10233f; background-size: 100% 2px, 100% 2px; }
+  section .rd-link.rd-link:hover::after { rotate: none; translate: 5px 0; }
+}
+@media (prefers-reduced-motion: reduce) { .rd-btn, header .rd-ask, button[type="submit"], .rd-link::after { transition: none !important; } }

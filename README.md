@@ -62,7 +62,7 @@ To set the theme for all visitors, change `key == 'luxury'` in `tools/make-theme
 | `index.html` | Page content, Tailwind theme, and the menu, tabs, filters, project popup, testimonials and form scripts |
 | `css/motion.css` | Animation, hover and theme button styles |
 | `css/redesign.css` | Current layout and look |
-| `js/redesign.js` | Card sliders |
+| `js/redesign.js` | Card sliders and mouse follower |
 | `index-previous.html` | The page as it was before the redesign |
 | `css/themes.css` | Generated colour themes |
 | `js/theme-switch.js` | Theme button |

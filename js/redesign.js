@@ -61,3 +61,42 @@ document.querySelectorAll('[data-slider]').forEach(function (s) {
   new IntersectionObserver(function (es) { visible = es[0].isIntersecting; schedule(); }, { threshold: 0.4 }).observe(s);
   label();
 });
+
+// Mouse follower: a dot on the pointer and a soft cloud that trails behind it and
+// grows over anything clickable. Mouse only, and off for reduced motion.
+(function () {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var clickable = 'a[href], button:not(:disabled), summary, select, label, [data-film], [role="button"], [role="tab"]';
+  function make(cls) {
+    var el = document.createElement('div');
+    el.className = cls;
+    el.setAttribute('aria-hidden', 'true');
+    el.appendChild(document.createElement('i'));
+    document.body.appendChild(el);
+    return el;
+  }
+  var ring = make('rd-cursor-ring'), dot = make('rd-cursor-dot');
+  var x = 0, y = 0, rx = 0, ry = 0, last = 0, raf = 0, shown = false;
+  function place(el, px, py) { el.style.transform = 'translate3d(' + px + 'px,' + py + 'px,0)'; }
+  function state(name, on) { ring.classList.toggle(name, on); dot.classList.toggle(name, on); }
+  function frame(now) {
+    // same trailing speed on 60Hz and 120Hz screens
+    var k = 1 - Math.exp(-(now - last) / 80);
+    last = now;
+    rx += (x - rx) * k; ry += (y - ry) * k;
+    place(ring, rx, ry);
+    raf = Math.abs(x - rx) + Math.abs(y - ry) > 0.1 ? requestAnimationFrame(frame) : 0;
+  }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    x = e.clientX; y = e.clientY;
+    if (!shown) { shown = true; rx = x; ry = y; place(ring, x, y); state('on', true); }
+    place(dot, x, y);
+    if (!raf) { last = performance.now(); raf = requestAnimationFrame(frame); }
+  }, { passive: true });
+  document.addEventListener('pointerover', function (e) { state('over', !!e.target.closest(clickable)); });
+  document.addEventListener('pointerdown', function () { state('down', true); });
+  document.addEventListener('pointerup', function () { state('down', false); });
+  document.documentElement.addEventListener('pointerleave', function () { shown = false; state('on', false); });
+})();

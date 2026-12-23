@@ -1,0 +1,58 @@
+/* Used by index-previous.html only.
+   Rounded corners, soft shadows and hover depth. */
+:root {
+  --shadow-sm: 0 1px 2px rgb(var(--c-charcoal) / .05), 0 4px 12px -4px rgb(var(--c-charcoal) / .08);
+  --shadow-md: 0 2px 4px rgb(var(--c-charcoal) / .04), 0 14px 32px -12px rgb(var(--c-charcoal) / .16);
+  --shadow-lg: 0 4px 10px rgb(var(--c-charcoal) / .06), 0 32px 60px -24px rgb(var(--c-charcoal) / .32);
+}
+
+/* cards, on light and dark sections */
+main :is(div, article).rounded-sm.border,
+main details.faq-item { box-shadow: var(--shadow-md); }
+main .bg-dark-background :is(div, article).rounded-sm.border,
+main .bg-dark-surface-container.rounded-sm { box-shadow: 0 18px 40px -18px rgb(0 0 0 / .6); }
+
+/* photos */
+main figure.rounded-sm,
+main .rounded-xs[class*="aspect-"] { box-shadow: var(--shadow-lg); }
+#project-modal .rounded-xs[class*="aspect-"] { border-radius: 14px; }
+
+/* large panels */
+main .rounded-sm.p-gutter-xl,
+#project-modal > div,
+#video-modal video { border-radius: 20px; }
+#project-modal > div { box-shadow: var(--shadow-lg); }
+
+/* FAQ: separate cards instead of ruled lines */
+#faq .border-t:has(> .faq-item) { display: flex; flex-direction: column; gap: 12px; border: 0; }
+#faq details.faq-item { border: 1px solid rgb(var(--c-light-outline-variant)); border-radius: 14px; background: rgb(var(--c-light-surface)); padding: 0 22px; transition: box-shadow .3s ease, border-color .3s ease; }
+#faq details.faq-item[open] { border-color: rgb(var(--c-muted-bronze)); box-shadow: var(--shadow-lg); }
+
+/* pill buttons and tags */
+a[data-component-type="button"],
+button[data-component-type="button"],
+button.project-filter,
+header a[href="#contact"].rounded-sm,
+#mobile-drawer a.mobile-nav-link.rounded-sm,
+#contact a[href^="https://wa.me"],
+main span.rounded-xs { border-radius: 9999px; }
+a[data-component-type="button"].bg-dark-primary,
+button[type="submit"] { box-shadow: 0 10px 24px -10px rgb(var(--c-charcoal) / .45); }
+
+/* form fields */
+#consultation-form :is(input, select, textarea) { border-radius: 10px; box-shadow: inset 0 1px 2px rgb(var(--c-charcoal) / .05); }
+
+/* hover depth (project, space and service cards already lift in motion.css) */
+@media (hover: hover) and (pointer: fine) {
+  main :is(div, article).rounded-sm.border:not(.p-gutter-xl):not(.lift),
+  main figure.rounded-sm { transition: box-shadow .35s ease, border-color .35s ease, translate .35s cubic-bezier(.22,1,.36,1); }
+  main :is(div, article).rounded-sm.border:not(.p-gutter-xl):not(.lift):hover,
+  main figure.rounded-sm:hover { translate: 0 -4px; box-shadow: var(--shadow-lg); }
+  main .lift.rounded-sm.border:hover { box-shadow: var(--shadow-lg); }
+  a[data-component-type="button"]:hover, button[type="submit"]:hover { box-shadow: 0 16px 30px -12px rgb(var(--c-charcoal) / .5); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main :is(div, article).rounded-sm.border, main figure.rounded-sm { transition: none; }
+  main :is(div, article).rounded-sm.border:hover, main figure.rounded-sm:hover { translate: 0 0; }
+}

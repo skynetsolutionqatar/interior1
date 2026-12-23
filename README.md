@@ -1,4 +1,4 @@
-# Atelier Vespera
+# Skyint
 
 A single-page website for an interior design and architecture studio. It is plain HTML, CSS and JavaScript, with no install or build step.
 
@@ -34,6 +34,8 @@ An internet connection is needed, because Tailwind CSS, Google Fonts and the Mot
 
 ## Colour themes
 
+The redesign uses one fixed palette, set at the top of `css/redesign.css`, and no longer loads the theme button. The notes below apply to `index-previous.html`.
+
 Use the palette button at the bottom right to switch theme. The choice is remembered in that browser only, so it does not change what other visitors see. `?theme=original` brings back the previous bronze colours.
 
 | Theme | Pair | Primary | Accent | Background | Tint | Text | Dark | Address |
@@ -59,6 +61,9 @@ To set the theme for all visitors, change `key == 'luxury'` in `tools/make-theme
 | --- | --- |
 | `index.html` | Page content, Tailwind theme, and the menu, tabs, filters, project popup, testimonials and form scripts |
 | `css/motion.css` | Animation, hover and theme button styles |
+| `css/redesign.css` | Current layout and look |
+| `js/redesign.js` | Card sliders |
+| `index-previous.html` | The page as it was before the redesign |
 | `css/themes.css` | Generated colour themes |
 | `js/theme-switch.js` | Theme button |
 | `tools/make-themes.py` | Builds the colour themes |

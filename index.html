@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Atelier Vespera — Luxury Interior Design &amp; Architecture</title>
+<title>Skyint — Luxury Interior Design &amp; Architecture</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -61,11 +61,11 @@ colors: {
 },
 borderRadius: {
 'none': '0px',
-'xs': '2px',
-'sm': '4px',
-'DEFAULT': '4px',
-'md': '8px',
-'lg': '12px',
+'xs': '8px',
+'sm': '14px',
+'DEFAULT': '10px',
+'md': '14px',
+'lg': '20px',
 'full': '9999px',
 },
 spacing: {
@@ -79,11 +79,11 @@ spacing: {
 'page-margin': '24px',
 },
 fontFamily: {
-'display': ['"Outfit"', 'sans-serif'],
-'headline': ['"Outfit"', 'sans-serif'],
-'title': ['"Manrope"', 'sans-serif'],
-'body': ['"Manrope"', 'sans-serif'],
-'label': ['"Manrope"', 'sans-serif'],
+'display': ['"Inter"', 'sans-serif'],
+'headline': ['"Inter"', 'sans-serif'],
+'title': ['"Inter"', 'sans-serif'],
+'body': ['"Inter"', 'sans-serif'],
+'label': ['"Inter"', 'sans-serif'],
 },
 fontSize: {
 'display-lg': ['68px', { lineHeight: '74px', letterSpacing: '-1.8px', fontWeight: '300' }],
@@ -124,7 +124,7 @@ transitionTimingFunction: {
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..700&amp;family=Outfit:wght@200..700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
 <style>
 .faq-item summary { cursor: pointer; list-style: none; }
@@ -140,7 +140,7 @@ direction: ltr; vertical-align: middle;
 [data-film] { cursor: pointer; }
 #video-modal { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgb(var(--c-dark-background) / .92); }
 .vm-panel { width: 100%; max-width: 960px; color: rgb(var(--c-soft-white)); }
-.vm-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; font-family: "Outfit", sans-serif; font-size: 22px; }
+.vm-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; font-family: "Inter", sans-serif; font-size: 22px; }
 .vm-panel button { border: 1px solid rgb(var(--c-dark-outline-variant)); border-radius: 4px; min-width: 44px; height: 44px; padding: 0 14px; color: rgb(var(--c-soft-white)); }
 .vm-panel button:hover { background: rgb(var(--c-dark-surface-container-high)); }
 .vm-stage { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000; border-radius: 4px; }
@@ -155,6 +155,7 @@ direction: ltr; vertical-align: middle;
 </style>
 <link rel="stylesheet" href="css/themes.css">
 <link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="css/redesign.css">
 <script>
 // apply the saved theme before the page paints
 try {
@@ -182,49 +183,21 @@ try {
 <!-- ===================================================================
 13. NAVIGATION (Transparent Glassmorphic Header + Mobile Drawer)
 =================================================================== -->
-<header class="fixed top-0 inset-x-0 z-50 bg-dark-background/75 backdrop-blur-md border-b border-soft-white/10">
-<p id="announcement" class="bg-dark-primary text-dark-on-primary text-center px-page-margin py-2 font-label text-label-sm uppercase"><a href="#contact" class="hover:underline">Now booking · Reply in 24 hours</a></p>
-<div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
-<!-- Brand Wordmark -->
-<a href="#home" class="flex items-center gap-gutter-sm text-soft-white shrink-0">
-<span class="w-7 h-7 border border-muted-bronze flex items-center justify-center rounded-xs">
-<span class="w-2.5 h-2.5 bg-muted-bronze"></span>
-</span>
-<span data-design-text-token="title-md" class="font-headline text-title-lg tracking-wider uppercase text-soft-white">Atelier Vespera</span>
-</a>
-
-  <!-- Desktop Links -->
-  <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-gutter-lg">
-    <a href="#home" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-white hover:text-dark-primary transition-colors duration-state-change">Home</a>
-    <a href="#about" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">About</a>
-    <a href="#services" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Services</a>
-    <a href="#spaces" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Spaces We Design</a>
-    <a href="#projects" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Projects</a>
-    <a href="#gallery" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Gallery</a>
-    <a href="#faq" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">FAQ</a>
-    <a href="#contact" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Contact</a>
-  </nav>
-
-  <!-- Desktop CTA + Mobile Menu Toggle -->
-  <div class="flex items-center gap-gutter-md shrink-0">
-    <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-gutter-sm bg-dark-primary text-dark-on-primary rounded-sm font-label text-label-md uppercase hover:bg-soft-beige transition-colors duration-state-change ease-state-change">
-      <span data-design-text-token="label-md">Book a Consultation</span>
-    </a>
-
-    <button id="mobile-menu-open" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-soft-white/25 text-soft-white hover:bg-soft-white/10 transition-colors duration-state-change">
-      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
-    </button>
-  </div>
+<header class="rd-header fixed top-0 inset-x-0 z-50">
+<div class="rd-bar">
+<button id="mobile-menu-open" type="button" class="rd-round" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="material-symbols-outlined" aria-hidden="true">menu</span></button>
+<a href="#home" class="rd-logo">Skyint</a>
+<nav aria-label="Primary Navigation" class="rd-pill"><a href="#about">Studio</a><a href="#services">Services</a><a href="#spaces">Spaces</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<a href="#contact" class="rd-ask"><span class="material-symbols-outlined" aria-hidden="true">forum</span>Enquire</a>
 </div>
-
 </header>
 <!-- Mobile Navigation Drawer -->
-<div id="mobile-drawer" hidden role="dialog" aria-modal="true" aria-label="Navigation menu" class="fixed inset-0 z-50 xl:hidden">
+<div id="mobile-drawer" hidden role="dialog" aria-modal="true" aria-label="Navigation menu" class="fixed inset-0 z-50">
 <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-dark-background/80 backdrop-blur-sm"></div>
 <aside class="fixed top-0 right-0 bottom-0 w-80 max-w-full bg-dark-surface text-dark-on-surface border-l border-dark-outline-variant p-gutter-xl flex flex-col justify-between overflow-y-auto">
 <div class="flex flex-col gap-gutter-xl">
 <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
-<span data-design-text-token="title-md" class="font-headline text-title-lg uppercase tracking-wider text-dark-on-surface">Atelier Vespera</span>
+<span data-design-text-token="title-md" class="font-headline text-title-lg uppercase tracking-wider text-dark-on-surface">Skyint</span>
 <button id="mobile-menu-close" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container">
 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
 </button>
@@ -263,42 +236,27 @@ try {
     <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pause</span>
   </button>
 
-  <div class="relative z-10 max-w-7xl mx-auto px-page-margin w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
-    <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
-      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-dark-primary bg-dark-background/60 px-gutter-sm py-gutter-xs rounded-xs w-fit">
-        International Interior Architecture &amp; Spatial Design Studio
-      </p>
-      <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-soft-white text-balance">
-        Transforming Spaces Into Experiences.
-      </h1>
-      <p data-design-text-token="body-lg" class="font-body text-body-lg text-soft-white/90 max-w-prose text-pretty">
-        From intimate master suites and bespoke modular kitchens to heritage Kerala residences, executive headquarters, and coastal luxury villas—we craft timeless environments shaped by light, proportion, and natural materiality.
-      </p>
-      <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
-        <a href="#spaces" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-dark-primary text-dark-on-primary rounded-sm font-label text-label-lg uppercase hover:bg-soft-beige transition-colors duration-state-change ease-state-change">
-          <span data-design-text-token="label-lg">Explore Our Designs</span>
-          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
-        </a>
-        <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md border border-soft-white/60 text-soft-white bg-dark-background/40 backdrop-blur-md rounded-sm font-label text-label-lg uppercase hover:bg-soft-white hover:text-charcoal transition-colors duration-state-change ease-state-change">
-          <span data-design-text-token="label-lg">Book a Consultation</span>
-        </a>
-      </div>
+  <div class="relative rd-hero">
+    <h1>Design your next space</h1>
+    <div class="rd-ask-box">
+      <p>Hello! We design homes, apartments, offices and hospitality spaces. What would you like to explore?</p>
+      <div class="rd-chips"><a href="#spaces">Spaces we design</a><a href="#projects">See our projects</a><a href="#process">How we work</a><a class="rd-go" href="#contact" aria-label="Book a consultation">&#8594;</a></div>
     </div>
-
-    <!-- Elegant Scroll Indicator & Studio Coordinates -->
-    <div class="lg:col-span-4 flex lg:flex-col items-center lg:items-end justify-between gap-gutter-lg text-soft-white/80">
-      <div class="hidden lg:flex flex-col items-end gap-gutter-xs text-right">
-        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">Kochi • Bengaluru • Dubai</span>
-        <span data-design-text-token="body-sm" class="font-body text-body-sm text-soft-beige">Residential • Corporate • Commercial</span>
-      </div>
-      <a href="#about" class="inline-flex items-center gap-gutter-sm text-soft-beige hover:text-soft-white transition-colors duration-state-change">
-        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Scroll to Discover</span>
-        <span class="w-8 h-8 rounded-full border border-soft-beige/40 flex items-center justify-center">
-          <span class="material-symbols-outlined text-title-md" aria-hidden="true">south</span>
-        </span>
-      </a>
-    </div>
+    <!-- Hero cards: hidden for now. Remove this comment opener and the closer below to show them again.
+    <div class="rd-tiles"><a class="rd-tile rd-violet" href="#spaces"><span class="rd-shot"><img src="images/kerala-home.jpg" alt=""><b>01</b></span><span class="rd-badge material-symbols-outlined" aria-hidden="true">home</span><span class="rd-body"><small>Residential</small><strong>Homes &amp; Villas</strong><span>Designed around how your family lives.</span></span><em>Explore Spaces<i aria-hidden="true">&#8599;</i></em></a><a class="rd-tile rd-coral" href="#services"><span class="rd-shot"><img src="images/kitchen.jpg" alt=""><b>02</b></span><span class="rd-badge material-symbols-outlined" aria-hidden="true">kitchen</span><span class="rd-body"><small>Custom Made</small><strong>Kitchens &amp; Furniture</strong><span>Modular kitchens and crafted joinery.</span></span><em>View Services<i aria-hidden="true">&#8599;</i></em></a><a class="rd-tile rd-teal" href="#projects"><span class="rd-shot"><img src="images/corporate-office.jpg" alt=""><b>03</b></span><span class="rd-badge material-symbols-outlined" aria-hidden="true">apartment</span><span class="rd-body"><small>Commercial</small><strong>Workplaces</strong><span>Offices that balance focus and comfort.</span></span><em>See Projects<i aria-hidden="true">&#8599;</i></em></a><a class="rd-tile rd-amber" href="#process"><span class="rd-shot"><img src="images/dining-study.jpg" alt=""><b>04</b></span><span class="rd-badge material-symbols-outlined" aria-hidden="true">conversion_path</span><span class="rd-body"><small>How We Work</small><strong>Five-Step Process</strong><span>From first meeting to final handover.</span></span><em>Our Process<i aria-hidden="true">&#8599;</i></em></a></div>
+    -->
   </div>
+</section>
+
+<section id="stories" class="rd-stories" data-slider data-autoplay="5000" aria-roledescription="carousel">
+  <div class="rd-wrap"><div class="rd-row"><h2 class="rd-eyebrow">Top Stories</h2><div class="rd-pager"><button type="button" data-step="-1" aria-label="Previous story">&#8592;</button><span><b>1</b> / <span></span></span><button type="button" data-step="1" aria-label="Next story">&#8594;</button></div></div><div class="rd-track"><article class="rd-story"><img src="images/hero-living-room.jpg" alt="Modern Luxury Villa" loading="lazy"><div><h3>Modern Luxury Villa</h3><p>A double-height living pavilion in Kochi</p><a class="rd-link" href="#projects">Read More</a></div></article><article class="rd-story"><img src="images/corporate-office.jpg" alt="Premium Corporate Office" loading="lazy"><div><h3>Premium Corporate Office</h3><p>An executive headquarters in Hyderabad</p><a class="rd-link" href="#projects">Read More</a></div></article><article class="rd-story"><img src="images/apartment.jpg" alt="Contemporary 3BHK Apartment" loading="lazy"><div><h3>Contemporary 3BHK Apartment</h3><p>Open-plan urban living in Bengaluru</p><a class="rd-link" href="#projects">Read More</a></div></article><article class="rd-story"><img src="images/cafe.jpg" alt="Modern Cafe Interior" loading="lazy"><div><h3>Modern Cafe Interior</h3><p>A heritage espresso bar in Fort Kochi</p><a class="rd-link" href="#projects">Read More</a></div></article></div><div class="rd-controls"><div class="rd-dots"></div><button type="button" class="rd-play" aria-label="Pause slideshow"><span class="material-symbols-outlined" aria-hidden="true">pause</span></button></div></div>
+</section>
+<section class="rd-section rd-white">
+  <div class="rd-wrap"><div class="rd-head"><h2>Crafting <mark>Intelligent</mark> Spaces</h2><p>Whether you are building a new home, renovating an apartment or planning a workplace, thoughtful design is what makes it work.</p></div>
+  <p class="rd-center"><a class="rd-btn" href="#contact">I'm Curious</a></p><div class="rd-three"><article class="rd-over"><img src="images/kerala-home.jpg" alt="" loading="lazy"><div><h3>Skyint Homes</h3><p>Villas, independent houses and apartments planned around how your family lives, with custom millwork and natural light.</p><a class="rd-link" href="#spaces">Learn More</a></div></article><article class="rd-over"><img src="images/corporate-office.jpg" alt="" loading="lazy"><div><h3>Skyint Workplaces</h3><p>Offices and executive suites that balance acoustics, focus and presence, delivered turnkey.</p><a class="rd-link" href="#projects">Learn More</a></div></article><article class="rd-over"><img src="images/cafe.jpg" alt="" loading="lazy"><div><h3>Skyint Hospitality</h3><p>Cafes, retail and hospitality interiors that give guests a reason to stay a little longer.</p><a class="rd-link" href="#projects">Learn More</a></div></article></div></div>
+</section>
+<section class="rd-section rd-black" data-slider>
+  <div class="rd-wrap"><div class="rd-head"><h2>Design In Action</h2><p>Rooms and styles from our studio, from quiet bedrooms to hard-working kitchens.</p></div><div class="rd-track"><article class="rd-over"><img src="images/bedroom.jpg" alt="" loading="lazy"><div><span class="rd-tag">Design Study</span><h3>Minimalist Master Bedroom</h3><p>A tranquil suite with a full-width linen headboard</p><a class="rd-btn" href="#contact">I'm Curious</a></div></article><article class="rd-over"><img src="images/kitchen.jpg" alt="" loading="lazy"><div><span class="rd-tag">Design Study</span><h3>Modern Modular Kitchen</h3><p>An island kitchen in charcoal and marble</p><a class="rd-btn" href="#contact">I'm Curious</a></div></article><article class="rd-over"><img src="images/penthouse.jpg" alt="" loading="lazy"><div><span class="rd-tag">Design Study</span><h3>Contemporary Luxury</h3><p>City-view living with stone and warm light</p><a class="rd-btn" href="#contact">I'm Curious</a></div></article><article class="rd-over"><img src="images/japandi.jpg" alt="" loading="lazy"><div><span class="rd-tag">Design Study</span><h3>Japandi Calm</h3><p>Scandinavian restraint meets Japanese craft</p><a class="rd-btn" href="#contact">I'm Curious</a></div></article></div><div class="rd-pager"><button type="button" data-step="-1" aria-label="Previous design">&#8592;</button><span><b>1</b> / <span></span></span><button type="button" data-step="1" aria-label="Next design">&#8594;</button></div></div>
 </section>
 
 <!-- ===== 4. TRUST METRICS ===== -->
@@ -336,7 +294,7 @@ try {
     </div>
     <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
       <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
-        Atelier Vespera is a multidisciplinary interior architecture practice uniting spatial planners, bespoke furniture makers, and turnkey execution teams. Whether reimagining a compact 1 BHK studio apartment or delivering a 40,000 sq. ft. corporate campus, every commission receives the same architectural rigor.
+        Skyint is a multidisciplinary interior architecture practice uniting spatial planners, bespoke furniture makers, and turnkey execution teams. Whether reimagining a compact 1 BHK studio apartment or delivering a 40,000 sq. ft. corporate campus, every commission receives the same architectural rigor.
       </p>
     </div>
   </div>
@@ -416,7 +374,7 @@ try {
     <!-- 8. Why Choose Us -->
     <div class="pt-gutter-xl border-t border-light-outline-variant grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
       <div class="lg:col-span-4">
-        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Why Atelier Vespera</p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Why Skyint</p>
         <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
           Crafted Without Compromise
         </h3>
@@ -1075,6 +1033,11 @@ try {
   </div>
 </section>
 
+<section class="rd-section rd-blue">
+  <div class="rd-wrap"><div class="rd-head"><h2>Rooms and Services</h2><p>We plan, design and build spaces that work well today and are ready for tomorrow.</p></div><ul class="rd-links"><li><a href="#contact">Complete Homes</a></li><li><a href="#contact">Luxury Villas</a></li><li><a href="#contact">Apartments</a></li><li><a href="#contact">Modular Kitchens</a></li><li><a href="#contact">Bedrooms</a></li><li><a href="#contact">Living Rooms</a></li><li><a href="#contact">Dining &amp; Study</a></li><li><a href="#contact">Offices</a></li><li><a href="#contact">Cafes</a></li><li><a href="#contact">Retail</a></li><li><a href="#contact">Hospitality</a></li><li><a href="#contact">Renovation</a></li></ul>
+  <div class="rd-head"><h2>Ideas, Walkthroughs<br>&amp; Studio Notes</h2><p>Perspectives from our studio to help you plan your own space.</p></div><div class="rd-bento"><article class="rd-news wide"><img src="images/villa-tour.jpg" alt="" loading="lazy"><div><span class="rd-tag">Video</span><h3>Villa Malabar: Dusk Walkthrough</h3><p>Take an architectural walk through one of our villa designs.</p><button type="button" class="rd-link" data-film="villa">Watch Now</button></div></article><article class="rd-news tall"><img src="images/dining-study.jpg" alt="" loading="lazy"><div><span class="rd-tag">Process</span><h3>From first meeting to handover</h3><p>Consultation, planning, 3D concept, execution and delivery.</p><a class="rd-link" href="#process">Read More</a></div></article><article class="rd-news tall"><img src="images/kitchen.jpg" alt="" loading="lazy"><div><span class="rd-tag">Ideas</span><h3>Kitchens built around how you cook</h3><p>Storage, movement and light planned before finishes.</p><a class="rd-link" href="#gallery">Read More</a></div></article><article class="rd-news wide"><img src="images/kerala-home.jpg" alt="" loading="lazy"><div><span class="rd-tag">Heritage</span><h3>Kerala homes, made contemporary</h3><p>Keeping the teakwood soul while planning for modern life.</p><a class="rd-link" href="#gallery">Read More</a></div></article></div></div>
+</section>
+
 <!-- ===== 10. TESTIMONIALS ===== -->
 <section class="bg-light-surface-container-low py-section-lg border-b border-light-outline-variant">
   <div class="max-w-5xl mx-auto px-page-margin">
@@ -1101,7 +1064,7 @@ try {
       </div>
       <div class="md:col-span-9 flex flex-col gap-gutter-md">
         <blockquote id="testimonial-quote" class="font-headline text-headline-sm text-light-on-surface text-pretty">
-          “Atelier Vespera transformed our ancestral Kochi residence into a serene contemporary sanctuary without losing its teakwood soul. Every joint, stone slab, and lighting cue was delivered on schedule.”
+          “Skyint transformed our ancestral Kochi residence into a serene contemporary sanctuary without losing its teakwood soul. Every joint, stone slab, and lighting cue was delivered on schedule.”
         </blockquote>
         <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs border-t border-light-outline-variant">
           <span id="testimonial-name" class="font-title text-title-md text-light-on-surface">Meera Nair</span>
@@ -1261,40 +1224,16 @@ try {
   </div>
 </section>
 
+<section class="rd-build">
+  <div class="rd-wrap"><div><span class="rd-tag">Consultation</span><h2>Build your dream space with Skyint</h2><p>Tell us about your property and timeline, and our architects will plan the next step with you.</p><a class="rd-btn rd-light" href="#contact">Start Your Project</a></div>
+  <img src="images/hero-living-room.jpg" alt="Double-height living room designed by the studio" loading="lazy"></div>
+</section>
+
 </main>
 <!-- ===== 13. FOOTER ===== -->
-<footer class="bg-dark-background text-dark-on-surface border-t border-dark-outline-variant py-section-sm">
-<div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-3 gap-gutter-xl font-body text-body-sm text-dark-on-surface-variant">
-<div class="flex flex-col gap-gutter-md">
-<div class="flex items-center gap-gutter-sm">
-<span class="w-5 h-5 border border-muted-bronze flex items-center justify-center rounded-xs"><span class="w-2 h-2 bg-muted-bronze"></span></span>
-<span class="font-headline text-title-lg uppercase tracking-wider text-soft-white">Atelier Vespera</span>
-</div>
-<p class="max-w-xs">Interior architecture for homes, apartments, offices and hospitality spaces.</p>
-</div>
-<nav aria-label="Footer">
-<h2 class="font-label text-label-sm uppercase text-dark-primary mb-gutter-md">Explore</h2>
-<ul class="grid grid-cols-2 gap-gutter-sm">
-<li><a href="#about" class="hover:text-soft-white transition-colors">About</a></li>
-<li><a href="#services" class="hover:text-soft-white transition-colors">Services</a></li>
-<li><a href="#spaces" class="hover:text-soft-white transition-colors">Spaces We Design</a></li>
-<li><a href="#process" class="hover:text-soft-white transition-colors">Process</a></li>
-<li><a href="#projects" class="hover:text-soft-white transition-colors">Projects</a></li>
-<li><a href="#gallery" class="hover:text-soft-white transition-colors">Gallery</a></li>
-<li><a href="#faq" class="hover:text-soft-white transition-colors">FAQ</a></li>
-</ul>
-</nav>
-<div>
-<h2 class="font-label text-label-sm uppercase text-dark-primary mb-gutter-md">Contact</h2>
-<ul class="flex flex-col gap-gutter-sm">
-<li><a href="tel:+914842398410" class="hover:text-soft-white transition-colors">+91 484 239 8410</a></li>
-<li><a href="mailto:studio@ateliervespera.com" class="hover:text-soft-white transition-colors">studio@ateliervespera.com</a></li>
-<li><a href="https://wa.me/914842398410" target="_blank" rel="noopener noreferrer" class="hover:text-soft-white transition-colors">WhatsApp</a></li>
-<li>Panampilly Nagar, Kochi • Indiranagar, Bengaluru</li>
-</ul>
-</div>
-<p class="md:col-span-3 pt-gutter-lg border-t border-dark-outline-variant">© 2026 Atelier Vespera Architecture &amp; Interiors. All rights reserved.</p>
-</div>
+<footer class="rd-footer">
+<div class="rd-wrap"><div><h2>Spaces</h2><ul><li><a href="#spaces">Residential</a></li><li><a href="#spaces">Apartments</a></li><li><a href="#spaces">Offices</a></li><li><a href="#spaces">Hospitality</a></li></ul></div><div><h2>Services</h2><ul><li><a href="#services">Interior Design</a></li><li><a href="#services">Architectural Planning</a></li><li><a href="#services">3D Visualization</a></li><li><a href="#services">Turnkey Execution</a></li></ul></div><div><h2>Company</h2><ul><li><a href="#about">About Us</a></li><li><a href="#process">Process</a></li><li><a href="#projects">Projects</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#faq">FAQ</a></li></ul></div><div><h2>Support</h2><ul><li><a href="tel:+914842398410">+91 484 239 8410</a></li><li><a href="mailto:studio@ateliervespera.com">studio@ateliervespera.com</a></li><li><a href="https://wa.me/914842398410">WhatsApp</a></li><li><a href="#contact">Contact Us</a></li></ul></div></div>
+<div class="rd-wrap rd-legal"><span class="rd-logo">Skyint</span><p>© 2026 Skyint Architecture &amp; Interiors. All rights reserved.</p></div>
 </footer>
 <!-- Interactive Project Quick-View Modal -->
 <div id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-background/80 backdrop-blur-sm">
@@ -1343,11 +1282,6 @@ openBtn.focus();
 }
 closeBtn.addEventListener('click', dismissDrawer);
 backdrop.addEventListener('click', dismissDrawer);
-// the drawer is hidden by CSS on wide screens, so release the scroll lock there
-matchMedia('(min-width: 1280px)').addEventListener('change', e => { if (e.matches && !drawer.hidden) toggleDrawer(false); });
-document.querySelectorAll('.mobile-nav-link').forEach(link => {
-link.addEventListener('click', () => toggleDrawer(false));
-});
 
 // Hero background video. Visitors who prefer reduced motion see the still image until they press play.
 const heroVideo = document.getElementById('hero-video');
@@ -1464,7 +1398,7 @@ else if (!e.shiftKey && document.activeElement === end) { e.preventDefault(); fi
 
 // Testimonial Carousel
 const testimonials = [
-{ quote: '“Atelier Vespera transformed our ancestral Kochi residence into a serene contemporary sanctuary without losing its teakwood soul. Every joint, stone slab, and lighting cue was delivered on schedule.”', name: 'Meera Nair', cat: 'Traditional Kerala Villa & Contemporary Interior' },
+{ quote: '“Skyint transformed our ancestral Kochi residence into a serene contemporary sanctuary without losing its teakwood soul. Every joint, stone slab, and lighting cue was delivered on schedule.”', name: 'Meera Nair', cat: 'Traditional Kerala Villa & Contemporary Interior' },
 { quote: '“Our 28,000 sq. ft. corporate headquarters now feels like a boutique hotel. Acoustic comfort and executive presence were elevated beyond our expectations.”', name: 'Vikramaditya Rao', cat: 'Corporate Office & Executive Cabins' },
 { quote: '“From 3D visualization to our island kitchen handover, the transparency and craftsmanship made renovating our 3BHK apartment effortless.”', name: 'Ananya &amp; Rohan Kapur', cat: 'Contemporary 3BHK Apartment' }
 ];
@@ -1483,8 +1417,8 @@ e.preventDefault();
 document.getElementById('form-confirmation').hidden = false;
 });
 </script>
-<script src="js/theme-switch.js"></script>
 <script src="js/video.js"></script>
+<script src="js/redesign.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/motion@11.18.2/dist/motion.js"></script>
 <script src="js/motion-effects.js"></script>
 </body></html>

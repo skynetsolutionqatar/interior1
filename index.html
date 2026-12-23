@@ -1,0 +1,1490 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atelier Vespera — Luxury Interior Design &amp; Architecture</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+darkMode: 'class',
+theme: {
+extend: {
+colors: {
+'warm-ivory': 'rgb(var(--c-warm-ivory) / <alpha-value>)',
+'soft-beige': 'rgb(var(--c-soft-beige) / <alpha-value>)',
+'muted-bronze': 'rgb(var(--c-muted-bronze) / <alpha-value>)',
+'charcoal': 'rgb(var(--c-charcoal) / <alpha-value>)',
+'soft-white': 'rgb(var(--c-soft-white) / <alpha-value>)',
+'dark-background': 'rgb(var(--c-dark-background) / <alpha-value>)',
+'light-primary': 'rgb(var(--c-light-primary) / <alpha-value>)',
+'light-on-primary': 'rgb(var(--c-light-on-primary) / <alpha-value>)',
+'light-primary-container': 'rgb(var(--c-light-primary-container) / <alpha-value>)',
+'light-on-primary-container': 'rgb(var(--c-light-on-primary-container) / <alpha-value>)',
+'light-secondary': 'rgb(var(--c-light-secondary) / <alpha-value>)',
+'light-on-secondary': 'rgb(var(--c-light-on-secondary) / <alpha-value>)',
+'light-secondary-container': 'rgb(var(--c-light-secondary-container) / <alpha-value>)',
+'light-on-secondary-container': 'rgb(var(--c-light-on-secondary-container) / <alpha-value>)',
+'light-surface': 'rgb(var(--c-light-surface) / <alpha-value>)',
+'light-surface-container-low': 'rgb(var(--c-light-surface-container-low) / <alpha-value>)',
+'light-surface-container': 'rgb(var(--c-light-surface-container) / <alpha-value>)',
+'light-surface-container-high': 'rgb(var(--c-light-surface-container-high) / <alpha-value>)',
+'light-surface-container-highest': 'rgb(var(--c-light-surface-container-highest) / <alpha-value>)',
+'light-on-surface': 'rgb(var(--c-light-on-surface) / <alpha-value>)',
+'light-on-surface-variant': 'rgb(var(--c-light-on-surface-variant) / <alpha-value>)',
+'light-outline': 'rgb(var(--c-light-outline) / <alpha-value>)',
+'light-outline-variant': 'rgb(var(--c-light-outline-variant) / <alpha-value>)',
+'light-success': '#3A6B4C',
+'light-warning': '#916D28',
+'light-error': '#BA1A1A',
+'light-on-error': '#FFFFFF',
+'dark-primary': 'rgb(var(--c-dark-primary) / <alpha-value>)',
+'dark-on-primary': 'rgb(var(--c-dark-on-primary) / <alpha-value>)',
+'dark-primary-container': 'rgb(var(--c-dark-primary-container) / <alpha-value>)',
+'dark-on-primary-container': 'rgb(var(--c-dark-on-primary-container) / <alpha-value>)',
+'dark-secondary': 'rgb(var(--c-dark-secondary) / <alpha-value>)',
+'dark-on-secondary': 'rgb(var(--c-dark-on-secondary) / <alpha-value>)',
+'dark-secondary-container': 'rgb(var(--c-dark-secondary-container) / <alpha-value>)',
+'dark-on-secondary-container': 'rgb(var(--c-dark-on-secondary-container) / <alpha-value>)',
+'dark-surface': 'rgb(var(--c-dark-surface) / <alpha-value>)',
+'dark-surface-container-low': 'rgb(var(--c-dark-surface-container-low) / <alpha-value>)',
+'dark-surface-container': 'rgb(var(--c-dark-surface-container) / <alpha-value>)',
+'dark-surface-container-high': 'rgb(var(--c-dark-surface-container-high) / <alpha-value>)',
+'dark-surface-container-highest': 'rgb(var(--c-dark-surface-container-highest) / <alpha-value>)',
+'dark-on-surface': 'rgb(var(--c-dark-on-surface) / <alpha-value>)',
+'dark-on-surface-variant': 'rgb(var(--c-dark-on-surface-variant) / <alpha-value>)',
+'dark-outline': 'rgb(var(--c-dark-outline) / <alpha-value>)',
+'dark-outline-variant': 'rgb(var(--c-dark-outline-variant) / <alpha-value>)',
+'dark-success': '#638A71',
+'dark-warning': '#D9B166',
+'dark-error': '#FFB4AB',
+'dark-on-error': '#690005',
+},
+borderRadius: {
+'none': '0px',
+'xs': '2px',
+'sm': '4px',
+'DEFAULT': '4px',
+'md': '8px',
+'lg': '12px',
+'full': '9999px',
+},
+spacing: {
+'gutter-xs': '4px',
+'gutter-sm': '8px',
+'gutter-md': '16px',
+'gutter-lg': '24px',
+'gutter-xl': '32px',
+'section-sm': '48px',
+'section-lg': '80px',
+'page-margin': '24px',
+},
+fontFamily: {
+'display': ['"Outfit"', 'sans-serif'],
+'headline': ['"Outfit"', 'sans-serif'],
+'title': ['"Manrope"', 'sans-serif'],
+'body': ['"Manrope"', 'sans-serif'],
+'label': ['"Manrope"', 'sans-serif'],
+},
+fontSize: {
+'display-lg': ['68px', { lineHeight: '74px', letterSpacing: '-1.8px', fontWeight: '300' }],
+'display-lg-mobile': ['38px', { lineHeight: '44px', letterSpacing: '-0.8px', fontWeight: '300' }],
+'display-md': ['48px', { lineHeight: '56px', letterSpacing: '-1.1px', fontWeight: '300' }],
+'display-md-mobile': ['31px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '300' }],
+'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '300' }],
+'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '400' }],
+'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+'headline-sm': ['21px', { lineHeight: '29px', letterSpacing: '-0.2px', fontWeight: '400' }],
+'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+'body-md': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+'body-sm': ['13.5px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.4px', fontWeight: '600' }],
+'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+'label-sm': ['11.5px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '600' }],
+},
+transitionDuration: {
+'state-change': '150ms',
+'image-reveal': '500ms',
+'drawer-slide': '300ms',
+},
+transitionDelay: {
+'state-change': '0ms',
+'image-reveal': '0ms',
+'drawer-slide': '0ms',
+},
+transitionTimingFunction: {
+'state-change': 'ease-out',
+'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+'drawer-slide': 'cubic-bezier(0.2, 0, 0, 1)',
+},
+},
+},
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..700&amp;family=Outfit:wght@200..700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<style>
+.faq-item summary { cursor: pointer; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary span { transition: rotate .2s ease; }
+.faq-item[open] summary span { rotate: 45deg; }
+.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+box-sizing: content-box; overflow: hidden; white-space: nowrap;
+direction: ltr; vertical-align: middle;
+}
+[hidden] { display: none !important; }
+[data-film] { cursor: pointer; }
+#video-modal { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgb(var(--c-dark-background) / .92); }
+.vm-panel { width: 100%; max-width: 960px; color: rgb(var(--c-soft-white)); }
+.vm-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; font-family: "Outfit", sans-serif; font-size: 22px; }
+.vm-panel button { border: 1px solid rgb(var(--c-dark-outline-variant)); border-radius: 4px; min-width: 44px; height: 44px; padding: 0 14px; color: rgb(var(--c-soft-white)); }
+.vm-panel button:hover { background: rgb(var(--c-dark-surface-container-high)); }
+.vm-stage { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000; border-radius: 4px; }
+#vm-video, #vm-slides, #vm-slides img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#vm-slides img { opacity: 0; transition: opacity 1s ease; }
+#vm-slides img.on { opacity: 1; animation: vm-zoom 6s linear forwards; }
+#vm-slides.paused img { animation-play-state: paused; }
+@keyframes vm-zoom { from { transform: scale(1); } to { transform: scale(1.12) translate(-1.5%, -1%); } }
+#vm-controls { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.vm-bar { flex: 1; height: 2px; background: rgb(var(--c-dark-outline-variant)); }
+.vm-bar i { display: block; height: 100%; width: 0; background: rgb(var(--c-dark-primary)); }
+</style>
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/motion.css">
+<script>
+// apply the saved theme before the page paints
+try {
+  var theme = new URLSearchParams(location.search).get('theme') || localStorage.getItem('theme');
+  if (theme) document.documentElement.dataset.theme = theme;
+} catch (e) {}
+</script>
+<script src="js/images.js"></script>
+<script>Object.assign(window.SITE_IMAGES, {
+ "images/hero-living-room.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrAwKDcc1m4Zt_za7gXV8UlIzTx0Gsr_fNhiNUv8P2a7u080_HUaH5MPiyYt18Si07xVX9YNliI5Pa8y1hapkI39geeD_2T_r_JDwtFM473F3lQFZMblOH1JODCyxjgn2ydAZyC-M-UTViElY8okEt7rUvZttm2cThQfgIBhG5ex5o0VZyXBUDMQs97qkCMdZUN06KrgDi-RhArmL7X3jbCrOeNNCzUuAHJuCNwkNhULsWNV795pAOIAyLCz",
+ "images/kerala-home.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrCsYv-FY82W19f2dzSZzH_5DEuUKyNVJPR3KCVYEhDYaWk2UGZCekaYDYZvHheauDJxL5P0n1tQkqDidymmKjYwpdFx2f3zrLm4XjhYt5unSAiRmD230XxH_jcmh-D_N74JKdukpuhVAGDPDzo1ZzLzWAPRzLvMCLU4ICuWKhB6l2B315miHHUDrEL9xULUG4ryYwyPe6JRVK2Yx8cVipu0RsKo1UscSmBbKFfnwjOSEXSETzO3cOOMw4SX59w4eRc",
+ "images/apartment.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrAjDAZ5yx_-VDJUfwDFuhxhPwc2E00wlWYmbJBthWqUZMfIUnn0C_HArxrWjoT1ecXO1hFzBH2UC-9aPL19DkZwF5iQTQ3x2d7O1kab_C4YcXIv0IU-7OvcoPK7B7rSiJ5eCg_kTjeI4_3TvUSU9oBCSg9q1bNb271jXdlxjGwaqMLhycQuYA7eHY78JoCcGttBE7r0TQ5CIWDw_GgbZelcY4XKOB9WrKOSOTnHbHU9WK6Xf3bQaiaccJUI6w",
+ "images/bedroom.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrBGQ1HYa3D2-INBNPAvUhKuf6KRq2DYgjuk5IFHVRgM0bE_nGxDNNbUKWHJ54Qaa-Vf4QPERWJKLBm_QEH73biVHTkpohhYSHeUhaJ-MWeo7R5LHQAHHgJW7XO3qRyi6j9eg8DqQkwiIyrQ71lDfcrglH39QtdHkdUwiCGadeuHo8JXd047r1ISs0BUqzOCsSgzeDRlXFUr-5G4sudzJGvaFZ04BKUngClNeLiIeNW9TaVMRvmydYnqeTjr",
+ "images/kitchen.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrCi_oZsECPnGl2PKvXr5vuSYvWT5BpZDeNLi8J4-2SiSCKfAGw02Lz1F-1TMBw7hbSPQMocPiG5z6dX0mSkoFXRG6giQa_VdJfjzI7Mj15KeuYcp07VLMRHDzhY8acvkqb6iifEfQKBJN25O4EwyMOfdYSAtUV1vOx1TGlJBnRrmc92WxzFCeUL8jVcnbXNLo165IEErKy6xcot4HHfGwz4f9wBRSsR64SmjxEW7eKygi5AECYS4F6oY1JKfw",
+ "images/dining-study.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrAgPZNmGwRWFNju10U_ek6cBQALy8yE5wJy5nuPMkpX0gTbMkAXv-ZSRni-eJ64CiHZ_bRb0HXOOt5ZTGJ4bvzMz3KRFL2h5Kl1CukcCY91TL8LktoKk_LJ_97Np4XEkvS_jieMnZo8VStAPfipI9AMK0m2FSovk4L8Gsj0c_WuvOH7UAv_MkBAYU2zvv2I_npZ_iXykDekwcNGVImN8z_CkVLW33AbqLmZ52ZOjpoxFMDGayRGybW5Qr5znj-BHYQ",
+ "images/cafe.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrBbLOC3NxGp2vl0YRZlhx9FE7iofTK4ewcyghaJTHIiJm-aC4Vb8nRaULAWy5g_jI5Kz2b1NC4-LYUf3jf40f1612RzX-EmtbLVPZxETip4JZHbZC8o4o5zIQU9hbJX8rwbVyw-CKF-jmzL1BJO9r7_D6gN3S0i2eziw50BihI5drz-sY6f9c2rN1fXOTFNTXcx2UisPXwc4237npDuOIkjouKRGoed-zotrXje5cRlcxUJyHhxhmGkIChGCXc",
+ "images/penthouse.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrBYqAolb6pVMc7m9ezJ_oFMBTdqhFyd8cKu3sajQsWY-VUBjkhX5ZB0aV-dkt4ZnnTu4rXSyUqj8EiIHa4LFpF1p70eWNdJEQS1YIogZuEusDl_8HfwHqBXRMSVWJYlAWre1HO2mJMuxVHl8528UwV-mBX1nW-y5EHWu8XzxP6iZpW1heHKnZ8USiNcSUYX0l8W3sEqOb_RKcm0AkC7ChJMMwhmXo3_irBoLS573CdmvqgrJ4L_VVQh7WRtePtC",
+ "images/corporate-office.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrBEKqfvHQXa2-p-fhVLdhkIaB-14Vb1qxAbPx2_vnn6H4aa3HKnQ2PAJc-6Zd_abUvVclnooMsssQjKpdMhAy3MIrJMWVQpExplDT55WbJpmASFVWZy02SQAmRLCmPlG7-lPTPCBNCBe-HS3icfvRAKU0RDA2igXL7SHqZROI7ezDhlexS9p0BTZtQvpFISpCrIWxmizNlj8hxBVNRIT-dFdrkDPXEynnc7nQaoNMCkY4PiVoqIRT8kRq2_lv0v",
+ "images/japandi.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrBaejI_3P27bJZygppyOoE9KYnPTT4NqDmt9uX3AiDM1Rl_5NayTBP1sEqv1X25myM1wgu0JANnU87TlaifmCNr2uCf8bkEhtoNpCuJqJTzvntZxemKCXnh0fhgLuXu9SrcmdfvMNlINWBUzyQRaglQKWyt7DleFpwptk8lCZYCrSDbzrWYn_19BHmfBgEv79qLJVrbFpwwxHH2nhP_rZaJ_dq_-GldHc-4HhCvI7gdkdqc6PmMPOSOOA",
+ "images/villa-tour.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrBTwvhnSYcIiFJ270G9mAHtGu_sSBYgUrn652_Bu2-pxT6aMNhADFK_8LJ6jjg_gIXpLPUuNjSXL8xD3ERPuw0LGsOxZDL9Vy0SQrTyPrhxK8E02KDCM7ZX0jWI_AefUcJC5Iq_8M0EeUTLP_YMHKjtPKhdb5kTndQi7HbMu29MfCSQIjjukoti8-Qx7ErNj_6eS82As9JAVP8dp8T4oOozNJaFIrQo3HVdU5Wb_LVke3i91udjicgdJA",
+ "images/client-portrait.jpg": "https://lh3.googleusercontent.com/aida/ALJJyrDXUmxG6YJSDb_CDrrslod3lJNq0b3mn-7_zR2kH24p3pCzPEcx-n8h3ggHICQv74tnrNy3KUqC-yqDxldlFQkmtWPQf22YK2JmaYjF74JdNe3IAJoHzijWZTv-V2zLo2ivX_EI0HeTK4dCLVKWaUQjO63vT1BB34f0EX2-YxjhPlp4YbBnlfj73y5i7aaCf8QzrcdDF76nL0O8j2xAooIEqphu65TbE_55jzDef7fQRfpawyp17PjvRBad"
+});</script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased overflow-x-hidden">
+<!-- ===================================================================
+13. NAVIGATION (Transparent Glassmorphic Header + Mobile Drawer)
+=================================================================== -->
+<header class="fixed top-0 inset-x-0 z-50 bg-dark-background/75 backdrop-blur-md border-b border-soft-white/10">
+<p id="announcement" class="bg-dark-primary text-dark-on-primary text-center px-page-margin py-2 font-label text-label-sm uppercase"><a href="#contact" class="hover:underline">Now booking · Reply in 24 hours</a></p>
+<div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+<!-- Brand Wordmark -->
+<a href="#home" class="flex items-center gap-gutter-sm text-soft-white shrink-0">
+<span class="w-7 h-7 border border-muted-bronze flex items-center justify-center rounded-xs">
+<span class="w-2.5 h-2.5 bg-muted-bronze"></span>
+</span>
+<span data-design-text-token="title-md" class="font-headline text-title-lg tracking-wider uppercase text-soft-white">Atelier Vespera</span>
+</a>
+
+  <!-- Desktop Links -->
+  <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-gutter-lg">
+    <a href="#home" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-white hover:text-dark-primary transition-colors duration-state-change">Home</a>
+    <a href="#about" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">About</a>
+    <a href="#services" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Services</a>
+    <a href="#spaces" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Spaces We Design</a>
+    <a href="#projects" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Projects</a>
+    <a href="#gallery" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Gallery</a>
+    <a href="#faq" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">FAQ</a>
+    <a href="#contact" data-design-text-token="label-md" class="font-label text-label-md uppercase text-soft-beige hover:text-soft-white transition-colors duration-state-change">Contact</a>
+  </nav>
+
+  <!-- Desktop CTA + Mobile Menu Toggle -->
+  <div class="flex items-center gap-gutter-md shrink-0">
+    <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-gutter-sm bg-dark-primary text-dark-on-primary rounded-sm font-label text-label-md uppercase hover:bg-soft-beige transition-colors duration-state-change ease-state-change">
+      <span data-design-text-token="label-md">Book a Consultation</span>
+    </a>
+
+    <button id="mobile-menu-open" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-soft-white/25 text-soft-white hover:bg-soft-white/10 transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+    </button>
+  </div>
+</div>
+
+</header>
+<!-- Mobile Navigation Drawer -->
+<div id="mobile-drawer" hidden role="dialog" aria-modal="true" aria-label="Navigation menu" class="fixed inset-0 z-50 xl:hidden">
+<div id="mobile-drawer-backdrop" class="fixed inset-0 bg-dark-background/80 backdrop-blur-sm"></div>
+<aside class="fixed top-0 right-0 bottom-0 w-80 max-w-full bg-dark-surface text-dark-on-surface border-l border-dark-outline-variant p-gutter-xl flex flex-col justify-between overflow-y-auto">
+<div class="flex flex-col gap-gutter-xl">
+<div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+<span data-design-text-token="title-md" class="font-headline text-title-lg uppercase tracking-wider text-dark-on-surface">Atelier Vespera</span>
+<button id="mobile-menu-close" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container">
+<span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+</button>
+</div>
+
+    <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+      <a href="#home" class="mobile-nav-link py-gutter-sm border-b border-dark-outline-variant/40 font-headline text-headline-sm text-dark-on-surface hover:text-dark-primary">Home</a>
+      <a href="#about" class="mobile-nav-link py-gutter-sm border-b border-dark-outline-variant/40 font-headline text-headline-sm text-dark-on-surface hover:text-dark-primary">About</a>
+      <a href="#services" class="mobile-nav-link py-gutter-sm border-b border-dark-outline-variant/40 font-headline text-headline-sm text-dark-on-surface hover:text-dark-primary">Services</a>
+      <a href="#spaces" class="mobile-nav-link py-gutter-sm border-b border-dark-outline-variant/40 font-headline text-headline-sm text-dark-on-surface hover:text-dark-primary">Spaces We Design</a>
+      <a href="#projects" class="mobile-nav-link py-gutter-sm border-b border-dark-outline-variant/40 font-headline text-headline-sm text-dark-on-surface hover:text-dark-primary">Projects</a>
+      <a href="#gallery" class="mobile-nav-link py-gutter-sm border-b border-dark-outline-variant/40 font-headline text-headline-sm text-dark-on-surface hover:text-dark-primary">Gallery</a>
+      <a href="#faq" class="mobile-nav-link py-gutter-sm border-b border-dark-outline-variant/40 font-headline text-headline-sm text-dark-on-surface hover:text-dark-primary">FAQ</a>
+      <a href="#contact" class="mobile-nav-link py-gutter-sm border-b border-dark-outline-variant/40 font-headline text-headline-sm text-dark-on-surface hover:text-dark-primary">Contact</a>
+    </nav>
+  </div>
+
+  <div class="pt-gutter-xl flex flex-col gap-gutter-md">
+    <a href="#contact" class="mobile-nav-link w-full inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-dark-primary text-dark-on-primary rounded-sm font-label text-label-lg uppercase">
+      Book a Consultation
+    </a>
+    <p class="font-label text-label-sm text-dark-on-surface-variant">+91 484 239 8410 • studio@ateliervespera.com</p>
+  </div>
+</aside>
+
+</div>
+<main>
+<!-- ===== 3. HERO ===== -->
+<section id="home" class="relative min-h-screen flex items-end pb-section-lg pt-32 bg-dark-background overflow-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<video id="hero-video" class="absolute inset-0 w-full h-full object-cover" poster="images/hero-living-room.jpg" muted loop playsinline preload="auto" aria-hidden="true">
+<source src="videos/hero.mp4" type="video/mp4">
+</video>
+<div class="absolute inset-0 bg-gradient-to-t from-dark-background/95 via-dark-background/60 to-dark-background/25"></div>
+
+  <button type="button" id="hero-video-toggle" hidden class="absolute top-32 right-6 z-20 inline-flex items-center justify-center w-11 h-11 rounded-full border border-soft-beige/40 bg-dark-background/60 text-soft-white hover:bg-dark-background transition-colors">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pause</span>
+  </button>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-page-margin w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+    <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-dark-primary bg-dark-background/60 px-gutter-sm py-gutter-xs rounded-xs w-fit">
+        International Interior Architecture &amp; Spatial Design Studio
+      </p>
+      <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-soft-white text-balance">
+        Transforming Spaces Into Experiences.
+      </h1>
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-soft-white/90 max-w-prose text-pretty">
+        From intimate master suites and bespoke modular kitchens to heritage Kerala residences, executive headquarters, and coastal luxury villas—we craft timeless environments shaped by light, proportion, and natural materiality.
+      </p>
+      <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+        <a href="#spaces" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-dark-primary text-dark-on-primary rounded-sm font-label text-label-lg uppercase hover:bg-soft-beige transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Explore Our Designs</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+        </a>
+        <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md border border-soft-white/60 text-soft-white bg-dark-background/40 backdrop-blur-md rounded-sm font-label text-label-lg uppercase hover:bg-soft-white hover:text-charcoal transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Book a Consultation</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Elegant Scroll Indicator & Studio Coordinates -->
+    <div class="lg:col-span-4 flex lg:flex-col items-center lg:items-end justify-between gap-gutter-lg text-soft-white/80">
+      <div class="hidden lg:flex flex-col items-end gap-gutter-xs text-right">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">Kochi • Bengaluru • Dubai</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-soft-beige">Residential • Corporate • Commercial</span>
+      </div>
+      <a href="#about" class="inline-flex items-center gap-gutter-sm text-soft-beige hover:text-soft-white transition-colors duration-state-change">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Scroll to Discover</span>
+        <span class="w-8 h-8 rounded-full border border-soft-beige/40 flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">south</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. TRUST METRICS ===== -->
+<section id="trust" aria-label="Studio at a glance" class="bg-light-primary py-section-sm">
+  <div class="max-w-7xl mx-auto px-page-margin">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-lg text-center">
+        <div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary tabular-nums">340+</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary">Completed Spaces</p>
+        </div>
+        <div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary tabular-nums">14 Yrs</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary">Architectural Practice</p>
+        </div>
+        <div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary tabular-nums">6</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary">Design Disciplines</p>
+        </div>
+        <div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary tabular-nums">100%</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary">Turnkey Precision</p>
+        </div>
+      </div>
+  </div>
+</section>
+
+<!-- ===== 5. VALUE PROPOSITION ===== -->
+<section id="about" class="bg-light-surface py-section-lg border-b border-light-outline-variant">
+  <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+    <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">The Studio</p>
+      <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+        Architecture of Calm &amp; Permanence
+      </h2>
+    </div>
+    <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+        Atelier Vespera is a multidisciplinary interior architecture practice uniting spatial planners, bespoke furniture makers, and turnkey execution teams. Whether reimagining a compact 1 BHK studio apartment or delivering a 40,000 sq. ft. corporate campus, every commission receives the same architectural rigor.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. SOCIAL PROOF ===== -->
+<section id="locations" class="bg-light-secondary-container py-section-sm border-b border-light-outline-variant">
+  <div class="max-w-7xl mx-auto px-page-margin flex flex-col items-center gap-gutter-lg text-center">
+    <h2 class="font-label text-label-sm uppercase text-light-primary">Homes, Offices &amp; Hospitality Spaces Across</h2>
+    <ul class="flex flex-wrap justify-center gap-x-10 gap-y-3">
+      <li class="font-headline text-headline-sm text-light-on-surface">Kochi</li>
+      <li class="font-headline text-headline-sm text-light-on-surface">Fort Kochi</li>
+      <li class="font-headline text-headline-sm text-light-on-surface">Bengaluru</li>
+      <li class="font-headline text-headline-sm text-light-on-surface">Hyderabad</li>
+      <li class="font-headline text-headline-sm text-light-on-surface">Chennai</li>
+      <li class="font-headline text-headline-sm text-light-on-surface">Trivandrum</li>
+      <li class="font-headline text-headline-sm text-light-on-surface">Calicut</li>
+      <li class="font-headline text-headline-sm text-light-on-surface">Thrissur</li>
+      <li class="font-headline text-headline-sm text-light-on-surface">Dubai</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 7. SERVICES & BENEFITS ===== -->
+<section id="services" class="bg-light-surface py-section-lg border-b border-light-outline-variant">
+  <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-section-sm">
+    <div>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">End-to-End Capabilities</p>
+      <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">
+        Architectural &amp; Interior Services
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+        <span class="material-symbols-outlined text-light-primary text-headline-md mb-gutter-sm" aria-hidden="true">architecture</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Complete Interior Design</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Holistic spatial concepts from initial moodboard to final styling.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+        <span class="material-symbols-outlined text-light-primary text-headline-md mb-gutter-sm" aria-hidden="true">foundation</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Architectural Planning</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Structural zoning, natural light orientation, and circulation.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+        <span class="material-symbols-outlined text-light-primary text-headline-md mb-gutter-sm" aria-hidden="true">floor_lamp</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">2D Floor Plans &amp; 3D</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Technical CAD layouts paired with photorealistic 3D interior visualization.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+        <span class="material-symbols-outlined text-light-primary text-headline-md mb-gutter-sm" aria-hidden="true">chair</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Furniture &amp; Kitchens</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Custom luxury furniture design and precision modular kitchens.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+        <span class="material-symbols-outlined text-light-primary text-headline-md mb-gutter-sm" aria-hidden="true">light</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Lighting &amp; Ceilings</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Architectural lighting plans and sculpted false ceiling designs.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+        <span class="material-symbols-outlined text-light-primary text-headline-md mb-gutter-sm" aria-hidden="true">straighten</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Space &amp; Material Curation</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Ergonomic space planning and curated stone, timber, and textile selection.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+        <span class="material-symbols-outlined text-light-primary text-headline-md mb-gutter-sm" aria-hidden="true">handyman</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Interior Renovation</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Sensitive structural upgrades and full aesthetic transformations.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+        <span class="material-symbols-outlined text-light-primary text-headline-md mb-gutter-sm" aria-hidden="true">key</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Turnkey Execution</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Single-point project management, site supervision, and white-glove handover.</p>
+      </div>
+    </div>
+
+    <!-- 8. Why Choose Us -->
+    <div class="pt-gutter-xl border-t border-light-outline-variant grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <div class="lg:col-span-4">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Why Atelier Vespera</p>
+        <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+          Crafted Without Compromise
+        </h3>
+      </div>
+      <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <div class="flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">verified</span>
+          <div>
+            <h4 class="font-title text-title-md text-light-on-surface">Experienced Design Professionals</h4>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Senior architects and interior specialists leading every commission.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">tune</span>
+          <div>
+            <h4 class="font-title text-title-md text-light-on-surface">Customized Design Solutions</h4>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Zero cookie-cutter templates; tailored to your site and lifestyle.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">diamond</span>
+          <div>
+            <h4 class="font-title text-title-md text-light-on-surface">Premium Materials &amp; Craftsmanship</h4>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Archival natural stone, seasoned timber, and artisan joinery.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">receipt_long</span>
+          <div>
+            <h4 class="font-title text-title-md text-light-on-surface">Transparent End-to-End Execution</h4>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Itemized BOQs, milestone schedules, and dedicated site management.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. SPACES WE DESIGN ===== -->
+<section id="spaces" class="bg-light-surface-container-low py-section-lg">
+  <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-section-sm">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant pb-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">Comprehensive Spatial Mastery</p>
+        <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">
+          Spaces We Design
+        </h2>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+        Every typology is treated as an independent architectural portfolio—tailored to how people live, gather, focus, and experience hospitality.
+      </p>
+    </div>
+
+    <!-- A. RESIDENTIAL & B. APARTMENTS (Asymmetric Editorial Split) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+      <!-- A. Residential Interior Design (7 cols) -->
+      <article class="lg:col-span-7 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="images/kerala-home.jpg" alt="Traditional Kerala home with contemporary teakwood and lime-plaster interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-background via-dark-background/75 to-transparent"></div>
+          <div class="absolute bottom-4 left-6 right-6 flex items-end justify-between gap-gutter-md">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary bg-dark-background/75 px-gutter-sm py-gutter-xs rounded-xs inline-block mb-gutter-xs">01 / Category A</span>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-white">Residential Interior Design</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-gutter-xl flex flex-col gap-gutter-md">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Bespoke architectural interiors crafted for multi-generational living, natural ventilation, and enduring warmth.
+          </p>
+          <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Complete Home Interiors</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Independent Houses</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Modern Family &amp; Luxury Homes</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Traditional Kerala + Contemporary</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Duplex &amp; Multi-Floor Residences</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">New Builds &amp; Home Renovation</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- B. Apartment & Flat Interior Design (5 cols) -->
+      <article class="lg:col-span-5 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="relative aspect-[4/3] overflow-hidden">
+          <img src="images/apartment.jpg" alt="Contemporary 3BHK luxury apartment open-plan living and dining interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-background/95 via-dark-background/60 to-transparent"></div>
+          <div class="absolute bottom-4 left-6 right-6">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">02 / Category B</span>
+            <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-white">Apartment &amp; Flat Interiors</h3>
+          </div>
+        </div>
+        <div class="p-gutter-xl flex flex-col gap-gutter-md">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Intelligent spatial planning and custom millwork that maximize light, storage, and elegance across every urban footprint.
+          </p>
+          <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">1 BHK • 2 BHK • 3 BHK</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">4 BHK Luxury Apartments</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Studio &amp; Compact Flats</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Rental Flat Solutions</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Space-Saving &amp; Premium Designs</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- C. INDIVIDUAL ROOM INTERIOR DESIGN (Interactive Tabbed Editorial Showcase) -->
+    <div class="bg-light-surface border border-light-outline-variant rounded-sm p-gutter-xl">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary">03 / Category C — Precision Room Commissions</span>
+          <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Individual Room Interior Design
+          </h3>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-md">
+          Commission a single transformative room or a cohesive suite of living, sleeping, culinary, and specialty spaces.
+        </p>
+      </div>
+
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+        <div role="tablist" aria-label="Individual Room Categories" class="flex flex-wrap items-center gap-gutter-lg border-b border-light-outline-variant">
+          <button role="tab" id="room-tab-living" aria-selected="true" aria-controls="room-panel-living" tabindex="0" class="room-tab inline-flex items-center gap-gutter-sm pb-gutter-md border-b-2 border-light-primary text-light-on-surface font-label text-label-lg uppercase transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">weekend</span>
+            <span data-design-text-token="label-lg">Living Room</span>
+          </button>
+          <button role="tab" id="room-tab-bedroom" aria-selected="false" aria-controls="room-panel-bedroom" tabindex="-1" class="room-tab inline-flex items-center gap-gutter-sm pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg uppercase transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bed</span>
+            <span data-design-text-token="label-lg">Bedroom</span>
+          </button>
+          <button role="tab" id="room-tab-kitchen" aria-selected="false" aria-controls="room-panel-kitchen" tabindex="-1" class="room-tab inline-flex items-center gap-gutter-sm pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg uppercase transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">countertops</span>
+            <span data-design-text-token="label-lg">Kitchen</span>
+          </button>
+          <button role="tab" id="room-tab-other" aria-selected="false" aria-controls="room-panel-other" tabindex="-1" class="room-tab inline-flex items-center gap-gutter-sm pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg uppercase transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">meeting_room</span>
+            <span data-design-text-token="label-lg">Other Rooms</span>
+          </button>
+        </div>
+
+        <!-- Panel: Living Room -->
+        <div role="tabpanel" id="room-panel-living" aria-labelledby="room-tab-living" tabindex="0" class="room-panel pt-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 aspect-[16/10] overflow-hidden rounded-xs">
+            <img src="images/hero-living-room.jpg" alt="Minimalist luxury living room with custom entertainment wall" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <h4 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Living Room Architecture</h4>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Social sanctuaries anchored by sculptural seating, acoustic paneling, and layered architectural lighting.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant font-body text-body-sm text-light-on-surface">
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Modern Living Rooms</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Luxury Living Rooms</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Minimalist Living Rooms</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>TV Unit &amp; Entertainment Walls</li>
+              <li class="flex items-center gap-gutter-xs sm:col-span-2"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>False Ceiling &amp; Cove Lighting Designs</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Panel: Bedroom -->
+        <div role="tabpanel" id="room-panel-bedroom" aria-labelledby="room-tab-bedroom" tabindex="0" hidden class="room-panel pt-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 aspect-[16/10] overflow-hidden rounded-xs">
+            <img src="images/bedroom.jpg" alt="Serene master bedroom with upholstered headboard and soft cove lighting" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <h4 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Bedroom Suites &amp; Wardrobes</h4>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Restorative private retreats combining tactile upholstery, concealed storage, and calming warm-ivory palettes.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant font-body text-body-sm text-light-on-surface">
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Master Bedroom Interiors</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Kids&#39; Bedroom Designs</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Guest Bedrooms</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Luxury Bedroom Interiors</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Wardrobe &amp; Storage Solutions</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Modern Headboard Designs</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Panel: Kitchen -->
+        <div role="tabpanel" id="room-panel-kitchen" aria-labelledby="room-tab-kitchen" tabindex="0" hidden class="room-panel pt-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 aspect-[16/10] overflow-hidden rounded-xs">
+            <img src="images/kitchen.jpg" alt="Modern modular island kitchen with waterfall stone and charcoal cabinetry" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <h4 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Culinary &amp; Modular Kitchens</h4>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Precision-engineered kitchens balancing ergonomic workflow, stone waterfall islands, and concealed pantry systems.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant font-body text-body-sm text-light-on-surface">
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Modular Kitchen Designs</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>L-Shaped &amp; U-Shaped Kitchens</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Island Kitchens</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Open Kitchen Concepts</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Modern Kitchen Storage</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Pantry &amp; Utility Spaces</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Panel: Other Rooms -->
+        <div role="tabpanel" id="room-panel-other" aria-labelledby="room-tab-other" tabindex="0" hidden class="room-panel pt-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 aspect-[16/10] overflow-hidden rounded-xs">
+            <img src="images/dining-study.jpg" alt="Bespoke dining and private study room with architectural paneling" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <h4 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Specialty &amp; Private Rooms</h4>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Dedicated environments crafted for focused work, quiet reflection, cinematic entertainment, and bespoke dressing.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant font-body text-body-sm text-light-on-surface">
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Dining Room Interiors</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Home Office &amp; Study Rooms</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Prayer Rooms</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Walk-In Wardrobes</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Luxury Bathrooms</li>
+              <li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_small</span>Home Theatre &amp; Gaming Rooms</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- E. COMMERCIAL & F. LUXURY SPECIAL PROJECTS (Asymmetric Editorial Row) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+      <!-- E. Commercial Interior Design (5 cols) -->
+      <article class="lg:col-span-5 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="relative aspect-[4/3] overflow-hidden">
+          <img src="images/cafe.jpg" alt="Upscale commercial boutique cafe and showroom with travertine counter" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-background/95 via-dark-background/60 to-transparent"></div>
+          <div class="absolute bottom-4 left-6 right-6">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">05 / Category E</span>
+            <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-white">Commercial Interiors</h3>
+          </div>
+        </div>
+        <div class="p-gutter-xl flex flex-col gap-gutter-md">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Brand-defining hospitality, retail, and healthcare spaces engineered for memorable guest journeys.
+          </p>
+          <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Retail Shops &amp; Showrooms</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Restaurants, Cafes &amp; Hotels</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Clinics &amp; Hospitals</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Salons &amp; Beauty Studios</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Jewellery Shops &amp; Boutiques</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Commercial Reception &amp; Education</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- F. Luxury & Special Interior Projects (7 cols) -->
+      <article class="lg:col-span-7 group bg-light-surface border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="images/penthouse.jpg" alt="Ultra-luxury penthouse interior with monolithic stone fireplace and panoramic view" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-background/95 via-dark-background/60 to-transparent"></div>
+          <div class="absolute bottom-4 left-6 right-6">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">06 / Category F</span>
+            <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-white">Luxury &amp; Special Projects</h3>
+          </div>
+        </div>
+        <div class="p-gutter-xl flex flex-col gap-gutter-md">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Flagship architectural commissions featuring custom-milled furniture, sculptural lighting, and rare stone finishes.
+          </p>
+          <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Luxury Villas &amp; Penthouses</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Resort Interiors</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Premium Hotel Suites</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Modern Architectural Interiors</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Custom Luxury Furniture</span>
+            <span class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-xs font-body text-body-sm text-light-on-surface">Designer Lighting Concepts</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. OFFICE & CORPORATE ===== -->
+<section class="bg-dark-background text-dark-on-surface py-section-lg">
+  <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+    <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">04 / Category D — Workplace Architecture</p>
+      <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-soft-white text-balance">
+        Office &amp; Corporate Interior Design
+      </h2>
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+        Workplaces engineered for clarity, acoustic comfort, and unmistakable corporate identity—from flagship CEO suites to agile IT campuses and co-working hubs.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-md border-t border-dark-outline-variant font-body text-body-sm text-soft-beige">
+        <span>• Corporate &amp; IT Company Offices</span>
+        <span>• Startup &amp; Co-Working Spaces</span>
+        <span>• Executive, CEO &amp; Manager Cabins</span>
+        <span>• Reception &amp; Waiting Areas</span>
+        <span>• Conference &amp; Meeting Rooms</span>
+        <span>• Employee Workstations &amp; Open Layouts</span>
+        <span>• Office Cafeterias &amp; Lounges</span>
+        <span>• Training &amp; Briefing Rooms</span>
+      </div>
+      <div class="pt-gutter-sm">
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-dark-primary text-dark-on-primary rounded-sm font-label text-label-lg uppercase hover:bg-soft-beige transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Plan Your Workspace</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="lg:col-span-7">
+      <div class="relative aspect-[16/10] overflow-hidden rounded-sm border border-dark-outline-variant">
+        <img src="images/corporate-office.jpg" alt="Corporate executive office and boardroom with fluted walnut walls and glass partitions" class="w-full h-full object-cover">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. HOW IT WORKS ===== -->
+<section id="process" class="bg-light-surface-container-low py-section-lg">
+  <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+    <div>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Methodology</p>
+      <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">
+        Our Five-Step Design Process
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-5 gap-gutter-md">
+      <div class="p-gutter-lg bg-light-surface border border-light-outline-variant rounded-sm flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-light-primary">STEP 01</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface">Consultation</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Understanding your lifestyle, brand vision, timeline, and budget.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface border border-light-outline-variant rounded-sm flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-light-primary">STEP 02</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface">Space Measurement &amp; Planning</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Laser site survey, 2D spatial zoning, and circulation studies.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface border border-light-outline-variant rounded-sm flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-light-primary">STEP 03</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface">Concept &amp; 3D Visualization</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Photorealistic renders, lighting simulations, and bespoke elevations.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface border border-light-outline-variant rounded-sm flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-light-primary">STEP 04</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface">Material Selection &amp; Execution</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Curated finishes, custom joinery, and supervised site build.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface border border-light-outline-variant rounded-sm flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-light-primary">STEP 05</span>
+        <h3 class="font-headline text-headline-sm text-light-on-surface">Final Delivery</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Art curation, styling, quality audit, and key handover.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. PORTFOLIO ===== -->
+<section id="projects" class="bg-light-surface py-section-lg border-b border-light-outline-variant">
+  <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+      <div>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Selected Works</p>
+        <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">
+          Our Signature Projects
+        </h2>
+      </div>
+
+      <!-- Portfolio Filter Tabs -->
+      <div role="group" aria-label="Filter Signature Projects" class="flex flex-wrap items-center gap-gutter-sm">
+        <button type="button" data-filter="all" aria-pressed="true" class="project-filter px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-md uppercase transition-colors duration-state-change">All</button>
+        <button type="button" data-filter="Residential" aria-pressed="false" class="project-filter px-gutter-md py-gutter-xs rounded-sm border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-md uppercase transition-colors duration-state-change">Residential</button>
+        <button type="button" data-filter="Commercial" aria-pressed="false" class="project-filter px-gutter-md py-gutter-xs rounded-sm border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-md uppercase transition-colors duration-state-change">Commercial</button>
+        <button type="button" data-filter="Corporate" aria-pressed="false" class="project-filter px-gutter-md py-gutter-xs rounded-sm border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-md uppercase transition-colors duration-state-change">Corporate &amp; Office</button>
+        <button type="button" data-filter="Rooms" aria-pressed="false" class="project-filter px-gutter-md py-gutter-xs rounded-sm border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-md uppercase transition-colors duration-state-change">Rooms</button>
+      </div>
+    </div>
+
+    <!-- 6 Featured Signature Projects Grid (All 10 accessible via filter/view) -->
+    <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl">
+      <!-- Project 1 -->
+      <article data-category="Residential" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="images/hero-living-room.jpg" alt="Modern Luxury Villa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Residential • Kochi</p>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Modern Luxury Villa</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Double-height travertine living pavilion with cantilevered teak stairs and courtyard water body.</p>
+          </div>
+          <button type="button" onclick="openProjectModal('villa')" class="mt-gutter-md pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between w-full text-left font-label text-label-md uppercase text-light-primary hover:text-light-on-surface transition-colors">
+            <span>View Project</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article data-category="Residential" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="images/apartment.jpg" alt="Contemporary 3BHK Apartment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Residential • Bengaluru</p>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Contemporary 3BHK Apartment</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Seamless open-plan urban apartment featuring fluted oak partitions and custom linen upholstery.</p>
+          </div>
+          <button type="button" onclick="openProjectModal('3bhk')" class="mt-gutter-md pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between w-full text-left font-label text-label-md uppercase text-light-primary hover:text-light-on-surface transition-colors">
+            <span>View Project</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article data-category="Corporate" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="images/corporate-office.jpg" alt="Premium Corporate Office" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Corporate • Hyderabad</p>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Premium Corporate Office</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">28,000 sq. ft. executive headquarters with acoustic walnut boardrooms and collaborative lounges.</p>
+          </div>
+          <button type="button" onclick="openProjectModal('office')" class="mt-gutter-md pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between w-full text-left font-label text-label-md uppercase text-light-primary hover:text-light-on-surface transition-colors">
+            <span>View Project</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article data-category="Rooms" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="images/bedroom.jpg" alt="Minimalist Master Bedroom" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Bedroom • Trivandrum</p>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Minimalist Master Bedroom</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Serene upholstered sanctuary with concealed walk-in wardrobe and warm architectural cove lighting.</p>
+          </div>
+          <button type="button" onclick="openProjectModal('bedroom')" class="mt-gutter-md pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between w-full text-left font-label text-label-md uppercase text-light-primary hover:text-light-on-surface transition-colors">
+            <span>View Project</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Project 5 -->
+      <article data-category="Rooms" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="images/kitchen.jpg" alt="Modern Modular Kitchen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Kitchen • Calicut</p>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Modern Modular Kitchen</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Matte charcoal cabinetry paired with a monolithic veined marble island and hidden utility pantry.</p>
+          </div>
+          <button type="button" onclick="openProjectModal('kitchen')" class="mt-gutter-md pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between w-full text-left font-label text-label-md uppercase text-light-primary hover:text-light-on-surface transition-colors">
+            <span>View Project</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Project 6 -->
+      <article data-category="Commercial" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[4/3] overflow-hidden">
+          <img src="images/cafe.jpg" alt="Modern Cafe Interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal ease-image-reveal">
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Commercial • Fort Kochi</p>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">Modern Cafe Interior</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Curved travertine espresso bar with brushed bronze shelving and sunlit heritage courtyard seating.</p>
+          </div>
+          <button type="button" onclick="openProjectModal('cafe')" class="mt-gutter-md pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between w-full text-left font-label text-label-md uppercase text-light-primary hover:text-light-on-surface transition-colors">
+            <span>View Project</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <!-- Additional Signature Commissions Strip (Executive Cabin, Duplex, Luxury Living, Reception) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg pt-gutter-md">
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm flex flex-col justify-between gap-gutter-sm">
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-primary">Office • Chennai</span>
+          <h4 class="font-headline text-headline-sm text-light-on-surface">Executive Office Cabin</h4>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Bespoke leather-inlaid desk and acoustic walnut paneling.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm flex flex-col justify-between gap-gutter-sm">
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-primary">Residential • Thrissur</span>
+          <h4 class="font-headline text-headline-sm text-light-on-surface">Contemporary Duplex House</h4>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Double-height atrium connecting two warm timber levels.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm flex flex-col justify-between gap-gutter-sm">
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-primary">Residential • Dubai</span>
+          <h4 class="font-headline text-headline-sm text-light-on-surface">Luxury Living Room</h4>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Monolithic travertine hearth with custom bronze pendants.</p>
+      </div>
+      <div class="p-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-sm flex flex-col justify-between gap-gutter-sm">
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-primary">Corporate • Mumbai</span>
+          <h4 class="font-headline text-headline-sm text-light-on-surface">Premium Reception Area</h4>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Sculptural stone concierge desk with warm linear lighting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. GALLERY ===== -->
+<section id="gallery" class="bg-light-surface-container-low py-section-lg">
+  <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+      <div>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Curated Aesthetics</p>
+        <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">
+          Design Inspiration Gallery
+        </h2>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">
+        Ten signature architectural vocabularies—from serene Japandi restraint to heritage Modern Classic.
+      </p>
+    </div>
+
+    <!-- Asymmetric Masonry Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+      <div class="md:col-span-4 flex flex-col gap-gutter-lg">
+        <figure class="group relative aspect-[3/4] overflow-hidden rounded-sm">
+          <img src="images/japandi.jpg" alt="Japandi interior style" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal">
+          <figcaption class="absolute bottom-3 left-3 right-3 px-gutter-md py-gutter-sm bg-dark-background/70 backdrop-blur-md rounded-xs flex items-center justify-between text-soft-white">
+            <span class="font-headline text-title-md">Japandi</span>
+            <span class="font-label text-label-sm uppercase text-dark-primary">Scandinavian • Minimal</span>
+          </figcaption>
+        </figure>
+        <figure class="group relative aspect-[4/3] overflow-hidden rounded-sm">
+          <img src="images/kitchen.jpg" alt="Modern Minimalist style" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal">
+          <figcaption class="absolute bottom-3 left-3 right-3 px-gutter-md py-gutter-sm bg-dark-background/70 backdrop-blur-md rounded-xs flex items-center justify-between text-soft-white">
+            <span class="font-headline text-title-md">Modern Minimalist</span>
+            <span class="font-label text-label-sm uppercase text-dark-primary">Industrial • Clean</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="md:col-span-4 flex flex-col gap-gutter-lg">
+        <figure class="group relative aspect-[4/3] overflow-hidden rounded-sm">
+          <img src="images/dining-study.jpg" alt="Modern Classic interior style" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal">
+          <figcaption class="absolute bottom-3 left-3 right-3 px-gutter-md py-gutter-sm bg-dark-background/70 backdrop-blur-md rounded-xs flex items-center justify-between text-soft-white">
+            <span class="font-headline text-title-md">Modern Classic</span>
+            <span class="font-label text-label-sm uppercase text-dark-primary">Transitional</span>
+          </figcaption>
+        </figure>
+        <figure class="group relative aspect-[3/4] overflow-hidden rounded-sm">
+          <img src="images/bedroom.jpg" alt="Warm Contemporary style" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal">
+          <figcaption class="absolute bottom-3 left-3 right-3 px-gutter-md py-gutter-sm bg-dark-background/70 backdrop-blur-md rounded-xs flex items-center justify-between text-soft-white">
+            <span class="font-headline text-title-md">Warm Contemporary</span>
+            <span class="font-label text-label-sm uppercase text-dark-primary">Luxury Modern</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="md:col-span-4 flex flex-col gap-gutter-lg">
+        <figure class="group relative aspect-[3/4] overflow-hidden rounded-sm">
+          <img src="images/kerala-home.jpg" alt="Traditional Kerala Contemporary interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal">
+          <figcaption class="absolute bottom-3 left-3 right-3 px-gutter-md py-gutter-sm bg-dark-background/70 backdrop-blur-md rounded-xs flex items-center justify-between text-soft-white">
+            <span class="font-headline text-title-md">Traditional &amp; Heritage</span>
+            <span class="font-label text-label-sm uppercase text-dark-primary">Vernacular</span>
+          </figcaption>
+        </figure>
+        <figure class="group relative aspect-[4/3] overflow-hidden rounded-sm">
+          <img src="images/penthouse.jpg" alt="Contemporary Luxury style" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-reveal">
+          <figcaption class="absolute bottom-3 left-3 right-3 px-gutter-md py-gutter-sm bg-dark-background/70 backdrop-blur-md rounded-xs flex items-center justify-between text-soft-white">
+            <span class="font-headline text-title-md">Contemporary Luxury</span>
+            <span class="font-label text-label-sm uppercase text-dark-primary">Bespoke</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. VIDEO SHOWCASE ===== -->
+<section class="bg-dark-background text-dark-on-surface py-section-lg">
+  <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+      <div>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary mb-gutter-xs">Motion &amp; Walkthroughs</p>
+        <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-soft-white">
+          Cinematic Video Showcase
+        </h2>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-md">
+        Step inside completed villas, corporate headquarters, and before-and-after transformations.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+      <div class="lg:col-span-8 relative aspect-[16/9] overflow-hidden rounded-sm border border-dark-outline-variant group">
+        <img src="images/villa-tour.jpg" alt="Luxury Villa Tour Video Preview" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-dark-background/70 flex flex-col items-center justify-center gap-gutter-md p-gutter-lg text-center">
+          <button type="button" aria-label="Play Luxury Villa Architectural Walkthrough" data-film="villa" class="w-16 h-16 rounded-full bg-dark-primary/90 text-dark-on-primary flex items-center justify-center hover:bg-soft-white transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">play_arrow</span>
+          </button>
+          <div>
+            <p class="font-label text-label-sm uppercase text-dark-primary">Featured Film • 04:18</p>
+            <h3 class="font-headline text-headline-md text-soft-white">Villa Malabar — Dusk Architectural Walkthrough</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 flex flex-col justify-between gap-gutter-sm">
+        <div class="p-gutter-md bg-dark-surface-container border border-dark-outline-variant rounded-sm flex items-center justify-between gap-gutter-md" data-film="transformations" role="button" tabindex="0">
+          <div>
+            <span class="font-label text-label-sm text-dark-primary uppercase">01 • Transformation</span>
+            <h4 class="font-title text-title-md text-soft-white">Complete Home Transformations</h4>
+          </div>
+          <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">play_circle</span>
+        </div>
+        <div class="p-gutter-md bg-dark-surface-container border border-dark-outline-variant rounded-sm flex items-center justify-between gap-gutter-md" data-film="office" role="button" tabindex="0">
+          <div>
+            <span class="font-label text-label-sm text-dark-primary uppercase">02 • Corporate</span>
+            <h4 class="font-title text-title-md text-soft-white">Office Interior Walkthroughs</h4>
+          </div>
+          <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">play_circle</span>
+        </div>
+        <div class="p-gutter-md bg-dark-surface-container border border-dark-outline-variant rounded-sm flex items-center justify-between gap-gutter-md" data-film="tours" role="button" tabindex="0">
+          <div>
+            <span class="font-label text-label-sm text-dark-primary uppercase">03 • Luxury</span>
+            <h4 class="font-title text-title-md text-soft-white">Luxury Villa &amp; Apartment Tours</h4>
+          </div>
+          <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">play_circle</span>
+        </div>
+        <div class="p-gutter-md bg-dark-surface-container border border-dark-outline-variant rounded-sm flex items-center justify-between gap-gutter-md" data-film="kitchen" role="button" tabindex="0">
+          <div>
+            <span class="font-label text-label-sm text-dark-primary uppercase">04 • Culinary &amp; Reveal</span>
+            <h4 class="font-title text-title-md text-soft-white">Kitchen &amp; Before/After Reels</h4>
+          </div>
+          <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">play_circle</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. TESTIMONIALS ===== -->
+<section class="bg-light-surface-container-low py-section-lg border-b border-light-outline-variant">
+  <div class="max-w-5xl mx-auto px-page-margin">
+    <div class="flex items-center justify-between mb-gutter-xl">
+      <div>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Client Reflections</p>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+          Trusted by Discerning Homeowners &amp; Leaders
+        </h2>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <button id="testimonial-prev" type="button" aria-label="Previous testimonial" class="w-11 h-11 rounded-full border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:border-light-primary transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </button>
+        <button id="testimonial-next" type="button" aria-label="Next testimonial" class="w-11 h-11 rounded-full border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:border-light-primary transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-light-surface border border-light-outline-variant rounded-sm p-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+      <div class="md:col-span-3 flex justify-center">
+        <img src="images/client-portrait.jpg" alt="Client portrait" class="w-28 h-28 rounded-full object-cover border border-light-outline-variant">
+      </div>
+      <div class="md:col-span-9 flex flex-col gap-gutter-md">
+        <blockquote id="testimonial-quote" class="font-headline text-headline-sm text-light-on-surface text-pretty">
+          “Atelier Vespera transformed our ancestral Kochi residence into a serene contemporary sanctuary without losing its teakwood soul. Every joint, stone slab, and lighting cue was delivered on schedule.”
+        </blockquote>
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+          <span id="testimonial-name" class="font-title text-title-md text-light-on-surface">Meera Nair</span>
+          <span class="text-light-outline">•</span>
+          <span id="testimonial-category" class="font-label text-label-sm uppercase text-light-primary">Traditional Kerala Villa &amp; Contemporary Interior</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 11. FAQ ===== -->
+<section id="faq" class="bg-light-surface py-section-lg border-b border-light-outline-variant">
+  <div class="max-w-3xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+    <div class="text-center">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Before You Enquire</p>
+      <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">Common Questions</h2>
+    </div>
+    <div class="border-t border-light-outline-variant">
+      <details class="faq-item border-b border-light-outline-variant">
+        <summary class="flex items-center justify-between gap-gutter-md py-gutter-lg font-headline text-headline-sm text-light-on-surface">What kinds of spaces do you design?<span class="material-symbols-outlined text-light-primary" aria-hidden="true">add</span></summary>
+        <p class="pb-gutter-lg font-body text-body-md text-light-on-surface-variant max-w-prose">Homes and villas, 1–4 BHK apartments, individual rooms such as kitchens and bedrooms, offices, and commercial and hospitality spaces.</p>
+      </details>
+      <details class="faq-item border-b border-light-outline-variant">
+        <summary class="flex items-center justify-between gap-gutter-md py-gutter-lg font-headline text-headline-sm text-light-on-surface">Where are your studios?<span class="material-symbols-outlined text-light-primary" aria-hidden="true">add</span></summary>
+        <p class="pb-gutter-lg font-body text-body-md text-light-on-surface-variant max-w-prose">Panampilly Nagar in Kochi and Indiranagar in Bengaluru.</p>
+      </details>
+      <details class="faq-item border-b border-light-outline-variant">
+        <summary class="flex items-center justify-between gap-gutter-md py-gutter-lg font-headline text-headline-sm text-light-on-surface">How does a project run?<span class="material-symbols-outlined text-light-primary" aria-hidden="true">add</span></summary>
+        <p class="pb-gutter-lg font-body text-body-md text-light-on-surface-variant max-w-prose">In five steps: consultation, space measurement and planning, concept and 3D visualization, material selection and execution, and final delivery.</p>
+      </details>
+      <details class="faq-item border-b border-light-outline-variant">
+        <summary class="flex items-center justify-between gap-gutter-md py-gutter-lg font-headline text-headline-sm text-light-on-surface">Can I see the design before work starts?<span class="material-symbols-outlined text-light-primary" aria-hidden="true">add</span></summary>
+        <p class="pb-gutter-lg font-body text-body-md text-light-on-surface-variant max-w-prose">Yes. The concept stage includes photorealistic 3D renders, lighting simulations and elevations.</p>
+      </details>
+      <details class="faq-item border-b border-light-outline-variant">
+        <summary class="flex items-center justify-between gap-gutter-md py-gutter-lg font-headline text-headline-sm text-light-on-surface">Do you take on renovations?<span class="material-symbols-outlined text-light-primary" aria-hidden="true">add</span></summary>
+        <p class="pb-gutter-lg font-body text-body-md text-light-on-surface-variant max-w-prose">Yes, from structural upgrades to full aesthetic transformations.</p>
+      </details>
+      <details class="faq-item border-b border-light-outline-variant">
+        <summary class="flex items-center justify-between gap-gutter-md py-gutter-lg font-headline text-headline-sm text-light-on-surface">Do you manage the site work too?<span class="material-symbols-outlined text-light-primary" aria-hidden="true">add</span></summary>
+        <p class="pb-gutter-lg font-body text-body-md text-light-on-surface-variant max-w-prose">Yes. Turnkey execution covers project management, site supervision and handover, with itemized BOQs and milestone schedules.</p>
+      </details>
+      <details class="faq-item border-b border-light-outline-variant">
+        <summary class="flex items-center justify-between gap-gutter-md py-gutter-lg font-headline text-headline-sm text-light-on-surface">What budget range do you work with?<span class="material-symbols-outlined text-light-primary" aria-hidden="true">add</span></summary>
+        <p class="pb-gutter-lg font-body text-body-md text-light-on-surface-variant max-w-prose">The enquiry form lists ranges from ₹15L–₹30L up to ₹1.5Cr and above.</p>
+      </details>
+      <details class="faq-item border-b border-light-outline-variant">
+        <summary class="flex items-center justify-between gap-gutter-md py-gutter-lg font-headline text-headline-sm text-light-on-surface">How soon will I hear back?<span class="material-symbols-outlined text-light-primary" aria-hidden="true">add</span></summary>
+        <p class="pb-gutter-lg font-body text-body-md text-light-on-surface-variant max-w-prose">Our principal architects respond within 24 hours to schedule a studio or site consultation.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 12. FINAL CTA / CONTACT ===== -->
+<section id="contact" class="bg-light-surface py-section-lg">
+  <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+    <!-- Studio Contact Info -->
+    <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+      <div>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary mb-gutter-xs">Begin Your Commission</p>
+        <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+          Book a Private Consultation
+        </h2>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+        Share your property details and timeline. Our principal architects respond within 24 hours to schedule a studio or site consultation.
+      </p>
+
+      <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+        <a href="tel:+914842398410" class="flex items-center gap-gutter-md text-light-on-surface hover:text-light-primary transition-colors">
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">call</span>
+          <span class="font-body text-body-md tabular-nums">+91 484 239 8410</span>
+        </a>
+        <a href="mailto:studio@ateliervespera.com" class="flex items-center gap-gutter-md text-light-on-surface hover:text-light-primary transition-colors">
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">mail</span>
+          <span class="font-body text-body-md">studio@ateliervespera.com</span>
+        </a>
+        <div class="flex items-center gap-gutter-md text-light-on-surface">
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">location_on</span>
+          <span class="font-body text-body-md">Panampilly Nagar, Kochi • Indiranagar, Bengaluru</span>
+        </div>
+        <a href="https://wa.me/914842398410" target="_blank" rel="noopener noreferrer" class="mt-gutter-sm inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md bg-light-surface-container-low border border-light-primary text-light-primary rounded-sm font-label text-label-md uppercase hover:bg-light-secondary-container transition-colors w-fit">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span>Connect on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Consultation Form -->
+    <div class="lg:col-span-7 bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-xl">
+      <form id="consultation-form" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Name</span>
+          <input type="text" required placeholder="Arjun Menon" class="w-full px-gutter-md py-gutter-md bg-light-surface border border-light-outline-variant rounded-sm text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Phone Number</span>
+          <input type="tel" required placeholder="+91 98470 12345" class="w-full px-gutter-md py-gutter-md bg-light-surface border border-light-outline-variant rounded-sm text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Email</span>
+          <input type="email" required placeholder="arjun@example.com" class="w-full px-gutter-md py-gutter-md bg-light-surface border border-light-outline-variant rounded-sm text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Project Type</span>
+          <select class="w-full px-gutter-md py-gutter-md bg-light-surface border border-light-outline-variant rounded-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option>Complete Home / Villa</option>
+            <option>Apartment / Flat (1–4 BHK)</option>
+            <option>Individual Room (Kitchen / Bedroom / Living)</option>
+            <option>Office / Corporate Space</option>
+            <option>Commercial / Hospitality / Retail</option>
+          </select>
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Property Type</span>
+          <select class="w-full px-gutter-md py-gutter-md bg-light-surface border border-light-outline-variant rounded-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option>New Build</option>
+            <option>Renovation &amp; Redesign</option>
+            <option>Commercial Fit-Out</option>
+          </select>
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Location</span>
+          <input type="text" placeholder="Kochi, Kerala" class="w-full px-gutter-md py-gutter-md bg-light-surface border border-light-outline-variant rounded-sm text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Estimated Budget</span>
+          <select class="w-full px-gutter-md py-gutter-md bg-light-surface border border-light-outline-variant rounded-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option>₹15L – ₹30L</option>
+            <option>₹30L – ₹75L</option>
+            <option>₹75L – ₹1.5Cr</option>
+            <option>₹1.5Cr+ Bespoke Architecture</option>
+          </select>
+        </label>
+
+        <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Project Description</span>
+          <textarea rows="3" placeholder="Tell us about your space, sq. ft. area, and desired aesthetic..." class="w-full px-gutter-md py-gutter-md bg-light-surface border border-light-outline-variant rounded-sm text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+        </label>
+
+        <div class="sm:col-span-2 flex items-center justify-between gap-gutter-md pt-gutter-sm">
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded-sm font-label text-label-lg uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Request Consultation</span>
+          </button>
+          <span id="form-confirmation" hidden class="font-body text-body-sm text-light-success font-medium">Thank you. Our studio will contact you shortly.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+<!-- ===== 13. FOOTER ===== -->
+<footer class="bg-dark-background text-dark-on-surface border-t border-dark-outline-variant py-section-sm">
+<div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-3 gap-gutter-xl font-body text-body-sm text-dark-on-surface-variant">
+<div class="flex flex-col gap-gutter-md">
+<div class="flex items-center gap-gutter-sm">
+<span class="w-5 h-5 border border-muted-bronze flex items-center justify-center rounded-xs"><span class="w-2 h-2 bg-muted-bronze"></span></span>
+<span class="font-headline text-title-lg uppercase tracking-wider text-soft-white">Atelier Vespera</span>
+</div>
+<p class="max-w-xs">Interior architecture for homes, apartments, offices and hospitality spaces.</p>
+</div>
+<nav aria-label="Footer">
+<h2 class="font-label text-label-sm uppercase text-dark-primary mb-gutter-md">Explore</h2>
+<ul class="grid grid-cols-2 gap-gutter-sm">
+<li><a href="#about" class="hover:text-soft-white transition-colors">About</a></li>
+<li><a href="#services" class="hover:text-soft-white transition-colors">Services</a></li>
+<li><a href="#spaces" class="hover:text-soft-white transition-colors">Spaces We Design</a></li>
+<li><a href="#process" class="hover:text-soft-white transition-colors">Process</a></li>
+<li><a href="#projects" class="hover:text-soft-white transition-colors">Projects</a></li>
+<li><a href="#gallery" class="hover:text-soft-white transition-colors">Gallery</a></li>
+<li><a href="#faq" class="hover:text-soft-white transition-colors">FAQ</a></li>
+</ul>
+</nav>
+<div>
+<h2 class="font-label text-label-sm uppercase text-dark-primary mb-gutter-md">Contact</h2>
+<ul class="flex flex-col gap-gutter-sm">
+<li><a href="tel:+914842398410" class="hover:text-soft-white transition-colors">+91 484 239 8410</a></li>
+<li><a href="mailto:studio@ateliervespera.com" class="hover:text-soft-white transition-colors">studio@ateliervespera.com</a></li>
+<li><a href="https://wa.me/914842398410" target="_blank" rel="noopener noreferrer" class="hover:text-soft-white transition-colors">WhatsApp</a></li>
+<li>Panampilly Nagar, Kochi • Indiranagar, Bengaluru</li>
+</ul>
+</div>
+<p class="md:col-span-3 pt-gutter-lg border-t border-dark-outline-variant">© 2026 Atelier Vespera Architecture &amp; Interiors. All rights reserved.</p>
+</div>
+</footer>
+<!-- Interactive Project Quick-View Modal -->
+<div id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-background/80 backdrop-blur-sm">
+<div class="bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm max-w-2xl w-full p-gutter-xl flex flex-col gap-gutter-lg max-h-[90vh] overflow-y-auto" data-stitch-vh="max-h-[921px]===max-h-[90vh]">
+<div class="flex items-start justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+<div>
+<p id="modal-category" class="font-label text-label-sm uppercase text-light-primary"></p>
+<h3 id="modal-title" class="font-headline text-headline-lg-mobile md:text-headline-md text-light-on-surface"></h3>
+</div>
+<button id="modal-close" type="button" aria-label="Close project preview" class="w-10 h-10 rounded-full border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low">
+<span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+</button>
+</div>
+<div class="aspect-[16/9] overflow-hidden rounded-xs">
+<img id="modal-image" src alt class="w-full h-full object-cover">
+</div>
+<p id="modal-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+<div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+<div>
+<span class="font-label text-label-sm uppercase text-light-primary">Material Palette</span>
+<p id="modal-materials" class="font-body text-body-sm text-light-on-surface"></p>
+</div>
+<div>
+<span class="font-label text-label-sm uppercase text-light-primary">Before &amp; After Scope</span>
+<p id="modal-scope" class="font-body text-body-sm text-light-on-surface"></p>
+</div>
+</div>
+</div>
+</div>
+<script data-stitch-original-script="caca9561edc719e3===../../images/hero_luxury_villa.jpg|||f7b39acbdbecbe52===../../images/cat_apartment_3bhk.jpg|||e52a95c94fbe44b9===../../images/cat_office_corporate.jpg|||b8cb1af8ba46c07f===../../images/cat_bedroom_master.jpg|||e349d8db5e112ca4===../../images/cat_kitchen_island.jpg|||e9f0166e597cb553===../../images/cat_commercial_cafe.jpg">
+// Mobile Drawer Toggle
+const drawer = document.getElementById('mobile-drawer');
+const openBtn = document.getElementById('mobile-menu-open');
+const closeBtn = document.getElementById('mobile-menu-close');
+const backdrop = document.getElementById('mobile-drawer-backdrop');
+function toggleDrawer(show) {
+drawer.hidden = !show;
+openBtn.setAttribute('aria-expanded', String(show));
+document.body.style.overflow = show ? 'hidden' : '';
+if (show) closeBtn.focus();
+}
+openBtn.addEventListener('click', () => toggleDrawer(true));
+function dismissDrawer() {
+toggleDrawer(false);
+openBtn.focus();
+}
+closeBtn.addEventListener('click', dismissDrawer);
+backdrop.addEventListener('click', dismissDrawer);
+// the drawer is hidden by CSS on wide screens, so release the scroll lock there
+matchMedia('(min-width: 1280px)').addEventListener('change', e => { if (e.matches && !drawer.hidden) toggleDrawer(false); });
+document.querySelectorAll('.mobile-nav-link').forEach(link => {
+link.addEventListener('click', () => toggleDrawer(false));
+});
+
+// Hero background video. Visitors who prefer reduced motion see the still image until they press play.
+const heroVideo = document.getElementById('hero-video');
+const heroToggle = document.getElementById('hero-video-toggle');
+function syncHeroToggle() {
+heroToggle.firstElementChild.textContent = heroVideo.paused ? 'play_arrow' : 'pause';
+heroToggle.setAttribute('aria-label', heroVideo.paused ? 'Play background video' : 'Pause background video');
+}
+heroVideo.muted = true;
+heroVideo.addEventListener('play', syncHeroToggle);
+heroVideo.addEventListener('pause', syncHeroToggle);
+heroToggle.addEventListener('click', () => { heroVideo.paused ? heroVideo.play() : heroVideo.pause(); });
+heroToggle.hidden = false;
+syncHeroToggle();
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) heroVideo.play().catch(syncHeroToggle);
+
+// Individual Room Tabs
+const roomTabs = document.querySelectorAll('.room-tab');
+const roomPanels = document.querySelectorAll('.room-panel');
+roomTabs.forEach(tab => {
+tab.addEventListener('click', () => {
+roomTabs.forEach(t => {
+t.setAttribute('aria-selected', 'false');
+t.setAttribute('tabindex', '-1');
+t.classList.remove('border-light-primary', 'text-light-on-surface');
+t.classList.add('border-transparent', 'text-light-on-surface-variant');
+});
+roomPanels.forEach(p => p.hidden = true);
+tab.setAttribute('aria-selected', 'true');
+tab.setAttribute('tabindex', '0');
+tab.classList.add('border-light-primary', 'text-light-on-surface');
+tab.classList.remove('border-transparent', 'text-light-on-surface-variant');
+const target = document.getElementById(tab.getAttribute('aria-controls'));
+if (target) target.hidden = false;
+});
+});
+
+roomTabs.forEach((tab, i) => {
+tab.addEventListener('keydown', e => {
+const last = roomTabs.length - 1;
+const next = { ArrowRight: i === last ? 0 : i + 1, ArrowLeft: i === 0 ? last : i - 1, Home: 0, End: last }[e.key];
+if (next === undefined) return;
+e.preventDefault();
+roomTabs[next].focus();
+roomTabs[next].click();
+});
+});
+
+// Signature Projects Filter
+const filterBtns = document.querySelectorAll('.project-filter');
+const projectCards = document.querySelectorAll('.project-card');
+filterBtns.forEach(btn => {
+btn.addEventListener('click', () => {
+const cat = btn.dataset.filter;
+filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+filterBtns.forEach(b => {
+b.classList.remove('bg-light-primary', 'text-light-on-primary');
+b.classList.add('border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+});
+btn.classList.add('bg-light-primary', 'text-light-on-primary');
+btn.classList.remove('border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+projectCards.forEach(card => {
+card.hidden = !(cat === 'all' || card.dataset.category === cat);
+});
+});
+});
+
+// Project Modal
+const projectData = {
+villa: { category: 'Residential • Kochi', title: 'Modern Luxury Villa', img: 'images/hero-living-room.jpg', desc: 'A 6,400 sq. ft. coastal residence organized around a double-height travertine living pavilion and indoor reflecting court.', materials: 'Honed Travertine, Burma Teak, Brushed Bronze', scope: 'Bare-shell architectural fit-out to turnkey styling' },
+'3bhk': { category: 'Residential • Bengaluru', title: 'Contemporary 3BHK Apartment', img: 'images/apartment.jpg', desc: 'An airy 2,150 sq. ft. urban apartment reconfigured with fluted oak sliding partitions and concealed storage walls.', materials: 'White Oak Veneer, Belgian Linen, Lime Plaster', scope: 'Full layout reconfiguration & custom millwork' },
+office: { category: 'Corporate • Hyderabad', title: 'Premium Corporate Office', img: 'images/corporate-office.jpg', desc: '28,000 sq. ft. executive headquarters balancing acoustic glass boardrooms with warm hospitality-grade lounges.', materials: 'Fluted Walnut, Acoustic Felt, Smoked Glass', scope: 'Turnkey corporate fit-out in 16 weeks' },
+bedroom: { category: 'Bedroom • Trivandrum', title: 'Minimalist Master Bedroom', img: 'images/bedroom.jpg', desc: 'A tranquil suite anchored by a wall-to-wall linen headboard, travertine plinths, and dimmable cove lighting.', materials: 'Bouclé Linen, Travertine, Matte Brass', scope: 'Single-room luxury suite transformation' },
+kitchen: { category: 'Kitchen • Calicut', title: 'Modern Modular Kitchen', img: 'images/kitchen.jpg', desc: 'Ergonomic island kitchen featuring anti-fingerprint charcoal cabinetry and a monolithic marble prep counter.', materials: 'Matte Lacquer, Calacatta Marble, Brushed Bronze', scope: 'Structural kitchen & utility pantry remodel' },
+cafe: { category: 'Commercial • Fort Kochi', title: 'Modern Cafe Interior', img: 'images/cafe.jpg', desc: 'Boutique espresso bar and gallery housed in a restored heritage structure with curved travertine counters.', materials: 'Curved Travertine, Cane, Aged Brass', scope: 'Heritage commercial restoration' }
+};
+const modal = document.getElementById('project-modal');
+const modalClose = document.getElementById('modal-close');
+let modalOpener = null;
+window.openProjectModal = function(key) {
+const d = projectData[key];
+if (!d) return;
+document.getElementById('modal-category').textContent = d.category;
+document.getElementById('modal-title').textContent = d.title;
+document.getElementById('modal-image').src = d.img;
+document.getElementById('modal-image').alt = d.title;
+document.getElementById('modal-desc').textContent = d.desc;
+document.getElementById('modal-materials').textContent = d.materials;
+document.getElementById('modal-scope').textContent = d.scope;
+modalOpener = document.activeElement;
+modal.hidden = false;
+document.body.style.overflow = 'hidden';
+modalClose.focus();
+};
+function closeProjectModal() {
+modal.hidden = true;
+document.body.style.overflow = '';
+if (modalOpener) modalOpener.focus();
+}
+modalClose.addEventListener('click', closeProjectModal);
+modal.addEventListener('click', (e) => { if (e.target === modal) closeProjectModal(); });
+
+// Escape closes the open dialog; Tab stays inside it
+document.addEventListener('keydown', e => {
+const open = !modal.hidden ? modal : !drawer.hidden ? drawer : null;
+if (!open) return;
+if (e.key === 'Escape') return open === modal ? closeProjectModal() : dismissDrawer();
+if (e.key !== 'Tab') return;
+const items = open.querySelectorAll('a[href], button');
+const first = items[0], end = items[items.length - 1];
+if (e.shiftKey && document.activeElement === first) { e.preventDefault(); end.focus(); }
+else if (!e.shiftKey && document.activeElement === end) { e.preventDefault(); first.focus(); }
+});
+
+// Testimonial Carousel
+const testimonials = [
+{ quote: '“Atelier Vespera transformed our ancestral Kochi residence into a serene contemporary sanctuary without losing its teakwood soul. Every joint, stone slab, and lighting cue was delivered on schedule.”', name: 'Meera Nair', cat: 'Traditional Kerala Villa & Contemporary Interior' },
+{ quote: '“Our 28,000 sq. ft. corporate headquarters now feels like a boutique hotel. Acoustic comfort and executive presence were elevated beyond our expectations.”', name: 'Vikramaditya Rao', cat: 'Corporate Office & Executive Cabins' },
+{ quote: '“From 3D visualization to our island kitchen handover, the transparency and craftsmanship made renovating our 3BHK apartment effortless.”', name: 'Ananya &amp; Rohan Kapur', cat: 'Contemporary 3BHK Apartment' }
+];
+let tIdx = 0;
+function renderTestimonial() {
+document.getElementById('testimonial-quote').textContent = testimonials[tIdx].quote;
+document.getElementById('testimonial-name').innerHTML = testimonials[tIdx].name;
+document.getElementById('testimonial-category').textContent = testimonials[tIdx].cat;
+}
+document.getElementById('testimonial-prev').addEventListener('click', () => { tIdx = (tIdx - 1 + testimonials.length) % testimonials.length; renderTestimonial(); });
+document.getElementById('testimonial-next').addEventListener('click', () => { tIdx = (tIdx + 1) % testimonials.length; renderTestimonial(); });
+
+// Form Confirmation
+document.getElementById('consultation-form').addEventListener('submit', (e) => {
+e.preventDefault();
+document.getElementById('form-confirmation').hidden = false;
+});
+</script>
+<script src="js/theme-switch.js"></script>
+<script src="js/video.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.18.2/dist/motion.js"></script>
+<script src="js/motion-effects.js"></script>
+</body></html>
